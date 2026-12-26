@@ -1,0 +1,5038 @@
+{
+ "league": {
+  "id": 1122026,
+  "name": "Mabingwa wa Signvrse"
+ },
+ "gws": [
+  18,
+  19,
+  20
+ ],
+ "me": "in6months",
+ "advice": "You are behind the leader by more than the usual spread of outcomes, so take calculated risks. Prefer swords (strong players your rivals don't own) and consider a low-ownership captain when it costs little in expected points.",
+ "z": -1.2757291107405795,
+ "standings": [
+  {
+   "manager": "Mawolangalanga",
+   "now": 1013,
+   "projected": 1174.9,
+   "p_lead_after_horizon": 0.996,
+   "p_win_league": 0.7605,
+   "is_me": false
+  },
+  {
+   "manager": "in6months",
+   "now": 918,
+   "projected": 1091.6,
+   "p_lead_after_horizon": 0.003,
+   "p_win_league": 0.0835,
+   "is_me": true
+  },
+  {
+   "manager": "Mbezy",
+   "now": 934,
+   "projected": 1089.2,
+   "p_lead_after_horizon": 0.001,
+   "p_win_league": 0.063,
+   "is_me": false
+  },
+  {
+   "manager": "Team Mamba",
+   "now": 929,
+   "projected": 1079.7,
+   "p_lead_after_horizon": 0.0,
+   "p_win_league": 0.049,
+   "is_me": false
+  },
+  {
+   "manager": "Wantam FC",
+   "now": 896,
+   "projected": 1057.5,
+   "p_lead_after_horizon": 0.0,
+   "p_win_league": 0.026,
+   "is_me": false
+  },
+  {
+   "manager": "Dark Horse",
+   "now": 875,
+   "projected": 1045.3,
+   "p_lead_after_horizon": 0.0,
+   "p_win_league": 0.0145,
+   "is_me": false
+  },
+  {
+   "manager": "Heha",
+   "now": 859,
+   "projected": 1021.9,
+   "p_lead_after_horizon": 0.0,
+   "p_win_league": 0.0035,
+   "is_me": false
+  },
+  {
+   "manager": "LB93's XI",
+   "now": 773,
+   "projected": 931.6,
+   "p_lead_after_horizon": 0.0,
+   "p_win_league": 0.0,
+   "is_me": false
+  },
+  {
+   "manager": "The Invincibles XI",
+   "now": 768,
+   "projected": 897.7,
+   "p_lead_after_horizon": 0.0,
+   "p_win_league": 0.0,
+   "is_me": false
+  },
+  {
+   "manager": "Sinzy Stars\ufffd",
+   "now": 716,
+   "projected": 855.9,
+   "p_lead_after_horizon": 0.0,
+   "p_win_league": 0.0,
+   "is_me": false
+  },
+  {
+   "manager": "Gamblers",
+   "now": 655,
+   "projected": 773.6,
+   "p_lead_after_horizon": 0.0,
+   "p_win_league": 0.0,
+   "is_me": false
+  }
+ ],
+ "eo": [
+  {
+   "element": 411,
+   "name": "Haaland",
+   "team": "MCI",
+   "position": "FWD",
+   "xpts": 5.85696886663968,
+   "league_eo": 170.0,
+   "my_mult": 2,
+   "net_exposure": 30.0,
+   "role": ""
+  },
+  {
+   "element": 1,
+   "name": "Raya",
+   "team": "ARS",
+   "position": "GKP",
+   "xpts": 3.384911470036388,
+   "league_eo": 90.0,
+   "my_mult": 1,
+   "net_exposure": 10.0,
+   "role": ""
+  },
+  {
+   "element": 115,
+   "name": "De Cuyper",
+   "team": "BHA",
+   "position": "DEF",
+   "xpts": 3.7566613622130927,
+   "league_eo": 70.0,
+   "my_mult": 1,
+   "net_exposure": 30.0,
+   "role": ""
+  },
+  {
+   "element": 426,
+   "name": "B.Fernandes",
+   "team": "MUN",
+   "position": "MID",
+   "xpts": 6.113059356636715,
+   "league_eo": 60.0,
+   "my_mult": 0,
+   "net_exposure": -60.0,
+   "role": "shield: rivals have, you don't"
+  },
+  {
+   "element": 79,
+   "name": "Evanilson",
+   "team": "BOU",
+   "position": "FWD",
+   "xpts": 4.109048002310213,
+   "league_eo": 60.0,
+   "my_mult": 0,
+   "net_exposure": -60.0,
+   "role": "shield: rivals have, you don't"
+  },
+  {
+   "element": 124,
+   "name": "Gro\u00df",
+   "team": "BHA",
+   "position": "MID",
+   "xpts": 4.008641487842706,
+   "league_eo": 50.0,
+   "my_mult": 0,
+   "net_exposure": -50.0,
+   "role": "shield: rivals have, you don't"
+  },
+  {
+   "element": 60,
+   "name": "Hill",
+   "team": "BOU",
+   "position": "DEF",
+   "xpts": 4.2926105877274106,
+   "league_eo": 40.0,
+   "my_mult": 0,
+   "net_exposure": -40.0,
+   "role": ""
+  },
+  {
+   "element": 8,
+   "name": "Calafiori",
+   "team": "ARS",
+   "position": "DEF",
+   "xpts": 2.530996216126936,
+   "league_eo": 40.0,
+   "my_mult": 0,
+   "net_exposure": -40.0,
+   "role": ""
+  },
+  {
+   "element": 366,
+   "name": "Wirtz",
+   "team": "LIV",
+   "position": "MID",
+   "xpts": 4.648318554885043,
+   "league_eo": 40.0,
+   "my_mult": 0,
+   "net_exposure": -40.0,
+   "role": ""
+  },
+  {
+   "element": 334,
+   "name": "Muharemovi\u0107",
+   "team": "LEE",
+   "position": "DEF",
+   "xpts": 4.565400101029628,
+   "league_eo": 40.0,
+   "my_mult": 1,
+   "net_exposure": 60.0,
+   "role": ""
+  },
+  {
+   "element": 453,
+   "name": "Barnes",
+   "team": "NEW",
+   "position": "MID",
+   "xpts": 4.730510512114511,
+   "league_eo": 40.0,
+   "my_mult": 0,
+   "net_exposure": -40.0,
+   "role": ""
+  },
+  {
+   "element": 68,
+   "name": "Tavernier",
+   "team": "BOU",
+   "position": "MID",
+   "xpts": 4.071995488099817,
+   "league_eo": 30.0,
+   "my_mult": 0,
+   "net_exposure": -30.0,
+   "role": ""
+  },
+  {
+   "element": 40,
+   "name": "Rogers",
+   "team": "CHE",
+   "position": "MID",
+   "xpts": 4.7981863673924545,
+   "league_eo": 30.0,
+   "my_mult": 1,
+   "net_exposure": 70.0,
+   "role": ""
+  },
+  {
+   "element": 4,
+   "name": "Gabriel",
+   "team": "ARS",
+   "position": "DEF",
+   "xpts": 4.310528488623571,
+   "league_eo": 20.0,
+   "my_mult": 0,
+   "net_exposure": -20.0,
+   "role": ""
+  },
+  {
+   "element": 166,
+   "name": "N.Jackson",
+   "team": "AVL",
+   "position": "FWD",
+   "xpts": 4.809022369483978,
+   "league_eo": 20.0,
+   "my_mult": 0,
+   "net_exposure": -20.0,
+   "role": ""
+  },
+  {
+   "element": 391,
+   "name": "Gvardiol",
+   "team": "MCI",
+   "position": "DEF",
+   "xpts": 2.9351765626367374,
+   "league_eo": 20.0,
+   "my_mult": 0,
+   "net_exposure": -20.0,
+   "role": ""
+  },
+  {
+   "element": 330,
+   "name": "Bogle",
+   "team": "LEE",
+   "position": "DEF",
+   "xpts": 4.188710797896703,
+   "league_eo": 20.0,
+   "my_mult": 1,
+   "net_exposure": 80.0,
+   "role": "sword: you have, rivals don't"
+  },
+  {
+   "element": 346,
+   "name": "Calvert-Lewin",
+   "team": "LEE",
+   "position": "FWD",
+   "xpts": 5.3358285742743305,
+   "league_eo": 20.0,
+   "my_mult": 1,
+   "net_exposure": 80.0,
+   "role": "sword: you have, rivals don't"
+  },
+  {
+   "element": 106,
+   "name": "Thiago",
+   "team": "BRE",
+   "position": "FWD",
+   "xpts": 5.010251263547778,
+   "league_eo": 20.0,
+   "my_mult": 0,
+   "net_exposure": -20.0,
+   "role": ""
+  },
+  {
+   "element": 566,
+   "name": "Silva",
+   "team": "BOU",
+   "position": "DEF",
+   "xpts": 4.271542523226434,
+   "league_eo": 20.0,
+   "my_mult": 0,
+   "net_exposure": -20.0,
+   "role": ""
+  },
+  {
+   "element": 86,
+   "name": "Lewis-Potter",
+   "team": "BRE",
+   "position": "MID",
+   "xpts": 3.8029157975906305,
+   "league_eo": 20.0,
+   "my_mult": 0,
+   "net_exposure": -20.0,
+   "role": ""
+  },
+  {
+   "element": 154,
+   "name": "Palmer",
+   "team": "CHE",
+   "position": "MID",
+   "xpts": 4.753825726148866,
+   "league_eo": 10.0,
+   "my_mult": 0,
+   "net_exposure": -10.0,
+   "role": ""
+  },
+  {
+   "element": 31,
+   "name": "Konsa",
+   "team": "ARS",
+   "position": "DEF",
+   "xpts": 2.2924560779773353,
+   "league_eo": 10.0,
+   "my_mult": 0,
+   "net_exposure": -10.0,
+   "role": ""
+  },
+  {
+   "element": 399,
+   "name": "Cherki",
+   "team": "MCI",
+   "position": "MID",
+   "xpts": 2.172254547527176,
+   "league_eo": 10.0,
+   "my_mult": 0,
+   "net_exposure": -10.0,
+   "role": ""
+  },
+  {
+   "element": 277,
+   "name": "Egan",
+   "team": "HUL",
+   "position": "DEF",
+   "xpts": 1.5323305214763523,
+   "league_eo": 10.0,
+   "my_mult": 0,
+   "net_exposure": -10.0,
+   "role": ""
+  },
+  {
+   "element": 279,
+   "name": "Ajayi",
+   "team": "HUL",
+   "position": "DEF",
+   "xpts": 1.8139552359279976,
+   "league_eo": 10.0,
+   "my_mult": 0,
+   "net_exposure": -10.0,
+   "role": ""
+  },
+  {
+   "element": 526,
+   "name": "Solanke",
+   "team": "TOT",
+   "position": "FWD",
+   "xpts": 2.386687436092407,
+   "league_eo": 10.0,
+   "my_mult": 0,
+   "net_exposure": -10.0,
+   "role": ""
+  },
+  {
+   "element": 10,
+   "name": "White",
+   "team": "ARS",
+   "position": "DEF",
+   "xpts": 2.6112914451016667,
+   "league_eo": 10.0,
+   "my_mult": 0,
+   "net_exposure": -10.0,
+   "role": ""
+  },
+  {
+   "element": 26,
+   "name": "Havertz",
+   "team": "ARS",
+   "position": "FWD",
+   "xpts": 3.4856645631534193,
+   "league_eo": 10.0,
+   "my_mult": 0,
+   "net_exposure": -10.0,
+   "role": ""
+  },
+  {
+   "element": 286,
+   "name": "Belloumi",
+   "team": "HUL",
+   "position": "MID",
+   "xpts": 2.130668319098103,
+   "league_eo": 10.0,
+   "my_mult": 0,
+   "net_exposure": -10.0,
+   "role": ""
+  },
+  {
+   "element": 15,
+   "name": "\u00d8degaard",
+   "team": "ARS",
+   "position": "MID",
+   "xpts": 4.059645877626531,
+   "league_eo": 10.0,
+   "my_mult": 1,
+   "net_exposure": 90.0,
+   "role": "sword: you have, rivals don't"
+  },
+  {
+   "element": 449,
+   "name": "Hall",
+   "team": "NEW",
+   "position": "DEF",
+   "xpts": 3.652226759462889,
+   "league_eo": 10.0,
+   "my_mult": 0,
+   "net_exposure": -10.0,
+   "role": ""
+  },
+  {
+   "element": 565,
+   "name": "M.Sangar\u00e9",
+   "team": "BRE",
+   "position": "MID",
+   "xpts": 2.6503884938769517,
+   "league_eo": 10.0,
+   "my_mult": 0,
+   "net_exposure": -10.0,
+   "role": ""
+  },
+  {
+   "element": 45,
+   "name": "McGinn",
+   "team": "AVL",
+   "position": "MID",
+   "xpts": 3.8135740778484952,
+   "league_eo": 10.0,
+   "my_mult": 0,
+   "net_exposure": -10.0,
+   "role": ""
+  },
+  {
+   "element": 472,
+   "name": "Murillo",
+   "team": "NFO",
+   "position": "DEF",
+   "xpts": 2.439034118705741,
+   "league_eo": 10.0,
+   "my_mult": 0,
+   "net_exposure": -10.0,
+   "role": ""
+  },
+  {
+   "element": 464,
+   "name": "Wissa",
+   "team": "NEW",
+   "position": "FWD",
+   "xpts": 1.262707673132683,
+   "league_eo": 10.0,
+   "my_mult": 0,
+   "net_exposure": -10.0,
+   "role": ""
+  },
+  {
+   "element": 70,
+   "name": "Kluivert",
+   "team": "BOU",
+   "position": "MID",
+   "xpts": 2.832834219197125,
+   "league_eo": 10.0,
+   "my_mult": 0,
+   "net_exposure": -10.0,
+   "role": ""
+  },
+  {
+   "element": 61,
+   "name": "Truffert",
+   "team": "BOU",
+   "position": "DEF",
+   "xpts": 3.2776120924862973,
+   "league_eo": 10.0,
+   "my_mult": 0,
+   "net_exposure": -10.0,
+   "role": ""
+  },
+  {
+   "element": 362,
+   "name": "Jacquet",
+   "team": "LIV",
+   "position": "DEF",
+   "xpts": 3.0419968664221404,
+   "league_eo": 10.0,
+   "my_mult": 0,
+   "net_exposure": -10.0,
+   "role": ""
+  },
+  {
+   "element": 229,
+   "name": "Tarkowski",
+   "team": "EVE",
+   "position": "DEF",
+   "xpts": 2.8442913542081407,
+   "league_eo": 10.0,
+   "my_mult": 0,
+   "net_exposure": -10.0,
+   "role": ""
+  },
+  {
+   "element": 480,
+   "name": "Gibbs-White",
+   "team": "NFO",
+   "position": "MID",
+   "xpts": 4.267513230016747,
+   "league_eo": 10.0,
+   "my_mult": 1,
+   "net_exposure": 90.0,
+   "role": "sword: you have, rivals don't"
+  },
+  {
+   "element": 356,
+   "name": "Virgil",
+   "team": "LIV",
+   "position": "DEF",
+   "xpts": 0.7136672664993,
+   "league_eo": 10.0,
+   "my_mult": 0,
+   "net_exposure": -10.0,
+   "role": ""
+  },
+  {
+   "element": 368,
+   "name": "Szoboszlai",
+   "team": "LIV",
+   "position": "MID",
+   "xpts": 3.4116026918820546,
+   "league_eo": 10.0,
+   "my_mult": 0,
+   "net_exposure": -10.0,
+   "role": ""
+  },
+  {
+   "element": 236,
+   "name": "Dewsbury-Hall",
+   "team": "EVE",
+   "position": "MID",
+   "xpts": 3.6500444840984696,
+   "league_eo": 10.0,
+   "my_mult": 0,
+   "net_exposure": -10.0,
+   "role": ""
+  },
+  {
+   "element": 496,
+   "name": "Kinsky",
+   "team": "TOT",
+   "position": "GKP",
+   "xpts": 2.098967485954367,
+   "league_eo": 10.0,
+   "my_mult": 0,
+   "net_exposure": -10.0,
+   "role": ""
+  },
+  {
+   "element": 112,
+   "name": "Van Hecke",
+   "team": "TOT",
+   "position": "DEF",
+   "xpts": 2.792863132288132,
+   "league_eo": 10.0,
+   "my_mult": 0,
+   "net_exposure": -10.0,
+   "role": ""
+  },
+  {
+   "element": 249,
+   "name": "Barry",
+   "team": "EVE",
+   "position": "FWD",
+   "xpts": 4.053445707397804,
+   "league_eo": 10.0,
+   "my_mult": 1,
+   "net_exposure": 90.0,
+   "role": "sword: you have, rivals don't"
+  },
+  {
+   "element": 369,
+   "name": "Ngumoha",
+   "team": "LIV",
+   "position": "MID",
+   "xpts": 1.759878193654878,
+   "league_eo": 10.0,
+   "my_mult": 0,
+   "net_exposure": -10.0,
+   "role": ""
+  },
+  {
+   "element": 379,
+   "name": "Isak",
+   "team": "LIV",
+   "position": "FWD",
+   "xpts": 4.340129030214441,
+   "league_eo": 10.0,
+   "my_mult": 0,
+   "net_exposure": -10.0,
+   "role": ""
+  },
+  {
+   "element": 95,
+   "name": "O.Dango",
+   "team": "BRE",
+   "position": "MID",
+   "xpts": 4.235569844408383,
+   "league_eo": 0.0,
+   "my_mult": 1,
+   "net_exposure": 100.0,
+   "role": "sword: you have, rivals don't"
+  }
+ ],
+ "plans": [
+  {
+   "option": 1,
+   "type": "max xPts",
+   "this_week": "Calafiori \u2192 Muharemovi\u0107",
+   "hits": 0,
+   "captain": "Haaland",
+   "chip": "",
+   "xpts_horizon": 162.3,
+   "mean_rank_horizon": 2.97,
+   "p_first_horizon": 0.003,
+   "p_first_season": 0.0835
+  },
+  {
+   "option": 2,
+   "type": "alternative 1",
+   "this_week": "Calafiori \u2192 Muharemovi\u0107, Hall \u2192 Silva",
+   "hits": 0,
+   "captain": "Haaland",
+   "chip": "",
+   "xpts_horizon": 161.1,
+   "mean_rank_horizon": 2.95,
+   "p_first_horizon": 0.0025,
+   "p_first_season": 0.0765
+  },
+  {
+   "option": 3,
+   "type": "alternative 2",
+   "this_week": "O.Dango \u2192 Thiago, Haaland \u2192 B.Fernandes",
+   "hits": 0,
+   "captain": "B.Fernandes",
+   "chip": "",
+   "xpts_horizon": 161.3,
+   "mean_rank_horizon": 3.08,
+   "p_first_horizon": 0.0075,
+   "p_first_season": 0.0835
+  },
+  {
+   "option": 4,
+   "type": "shield: Evanilson",
+   "this_week": "O.Dango \u2192 Evanilson, Haaland \u2192 B.Fernandes",
+   "hits": 0,
+   "captain": "B.Fernandes",
+   "chip": "",
+   "xpts_horizon": 159.1,
+   "mean_rank_horizon": 3.14,
+   "p_first_horizon": 0.0045,
+   "p_first_season": 0.0735
+  },
+  {
+   "option": 5,
+   "type": "shield: B.Fernandes",
+   "this_week": "O.Dango \u2192 Thiago, Haaland \u2192 B.Fernandes",
+   "hits": 0,
+   "captain": "B.Fernandes",
+   "chip": "",
+   "xpts_horizon": 161.3,
+   "mean_rank_horizon": 3.08,
+   "p_first_horizon": 0.0075,
+   "p_first_season": 0.0835
+  },
+  {
+   "option": 6,
+   "type": "sword: Isak",
+   "this_week": "O.Dango \u2192 Isak, Haaland \u2192 B.Fernandes",
+   "hits": 0,
+   "captain": "B.Fernandes",
+   "chip": "",
+   "xpts_horizon": 160.7,
+   "mean_rank_horizon": 3.11,
+   "p_first_horizon": 0.007,
+   "p_first_season": 0.0835
+  },
+  {
+   "option": 7,
+   "type": "sword: Palmer",
+   "this_week": "Calafiori \u2192 Palmer, Rogers \u2192 O'Shea",
+   "hits": 0,
+   "captain": "Haaland",
+   "chip": "",
+   "xpts_horizon": 158.8,
+   "mean_rank_horizon": 3.17,
+   "p_first_horizon": 0.002,
+   "p_first_season": 0.073
+  }
+ ],
+ "captains": [
+  {
+   "captain": "Haaland",
+   "my_gw_xpts": 58.0956538965432,
+   "league_eo": 170.0,
+   "p_beat_rival_avg": 0.6306,
+   "p_top_score_gw": 0.165,
+   "p_lead_after_gw": 0.0
+  },
+  {
+   "captain": "Calvert-Lewin",
+   "my_gw_xpts": 57.38292775938194,
+   "league_eo": 20.0,
+   "p_beat_rival_avg": 0.5958500000000001,
+   "p_top_score_gw": 0.1785,
+   "p_lead_after_gw": 0.0
+  },
+  {
+   "captain": "Rogers",
+   "my_gw_xpts": 57.214476947101765,
+   "league_eo": 30.0,
+   "p_beat_rival_avg": 0.5956499999999999,
+   "p_top_score_gw": 0.1835,
+   "p_lead_after_gw": 0.0
+  },
+  {
+   "captain": "Muharemovi\u0107",
+   "my_gw_xpts": 56.717699633005076,
+   "league_eo": 40.0,
+   "p_beat_rival_avg": 0.59095,
+   "p_top_score_gw": 0.164,
+   "p_lead_after_gw": 0.0
+  },
+  {
+   "captain": "Gibbs-White",
+   "my_gw_xpts": 56.87320274659246,
+   "league_eo": 10.0,
+   "p_beat_rival_avg": 0.5909,
+   "p_top_score_gw": 0.171,
+   "p_lead_after_gw": 0.0
+  },
+  {
+   "captain": "O.Dango",
+   "my_gw_xpts": 56.494220818147994,
+   "league_eo": 0.0,
+   "p_beat_rival_avg": 0.5803499999999999,
+   "p_top_score_gw": 0.162,
+   "p_lead_after_gw": 0.0
+  }
+ ],
+ "head_to_head": [
+  {
+   "rival": "Mawolangalanga",
+   "gap_now": -95,
+   "p_outscore_this_gw": 0.5355,
+   "exp_margin_this_gw": 1.4620787525707857,
+   "captain": "Haaland"
+  },
+  {
+   "rival": "Mbezy",
+   "gap_now": -16,
+   "p_outscore_this_gw": 0.589,
+   "exp_margin_this_gw": 3.3724663270590827,
+   "captain": "Haaland"
+  },
+  {
+   "rival": "Team Mamba",
+   "gap_now": -11,
+   "p_outscore_this_gw": 0.6485,
+   "exp_margin_this_gw": 6.049369462701492,
+   "captain": "Haaland"
+  },
+  {
+   "rival": "Wantam FC",
+   "gap_now": 22,
+   "p_outscore_this_gw": 0.5265,
+   "exp_margin_this_gw": 1.1871411142470316,
+   "captain": "Haaland"
+  },
+  {
+   "rival": "Dark Horse",
+   "gap_now": 43,
+   "p_outscore_this_gw": 0.4725,
+   "exp_margin_this_gw": -1.4088505219491199,
+   "captain": "Haaland"
+  },
+  {
+   "rival": "Heha",
+   "gap_now": 59,
+   "p_outscore_this_gw": 0.5225,
+   "exp_margin_this_gw": 0.545761532719247,
+   "captain": "Haaland"
+  },
+  {
+   "rival": "LB93's XI",
+   "gap_now": 145,
+   "p_outscore_this_gw": 0.6515,
+   "exp_margin_this_gw": 5.988397697336972,
+   "captain": "Haaland"
+  },
+  {
+   "rival": "The Invincibles XI",
+   "gap_now": 150,
+   "p_outscore_this_gw": 0.7705,
+   "exp_margin_this_gw": 14.183080599418842,
+   "captain": "B.Fernandes"
+  },
+  {
+   "rival": "Sinzy Stars\ufffd",
+   "gap_now": 202,
+   "p_outscore_this_gw": 0.7315,
+   "exp_margin_this_gw": 9.797392739967442,
+   "captain": "B.Fernandes"
+  },
+  {
+   "rival": "Gamblers",
+   "gap_now": 263,
+   "p_outscore_this_gw": 0.858,
+   "exp_margin_this_gw": 19.102305954656565,
+   "captain": "B.Fernandes"
+  }
+ ],
+ "plan_weeks": [
+  [
+   {
+    "gw": 18,
+    "chip": null,
+    "xpts": 54.36,
+    "hits": 0,
+    "free_transfers": 2,
+    "bank": 0.4,
+    "transfers_in": [
+     {
+      "element": 334,
+      "name": "Muharemovi\u0107",
+      "team": "LEE",
+      "position": "DEF",
+      "price": 5.5,
+      "xpts": 4.57,
+      "fixture": "HUL(A)"
+     }
+    ],
+    "transfers_out": [
+     {
+      "element": 8,
+      "name": "Calafiori",
+      "team": "ARS",
+      "position": "DEF",
+      "price": 5.5,
+      "xpts": 2.53,
+      "fixture": "FUL(A)"
+     }
+    ],
+    "lineup": [
+     {
+      "element": 1,
+      "name": "Raya",
+      "team": "ARS",
+      "position": "GKP",
+      "price": 6.2,
+      "xpts": 3.38,
+      "fixture": "FUL(A)"
+     },
+     {
+      "element": 334,
+      "name": "Muharemovi\u0107",
+      "team": "LEE",
+      "position": "DEF",
+      "price": 5.5,
+      "xpts": 4.57,
+      "fixture": "HUL(A)"
+     },
+     {
+      "element": 330,
+      "name": "Bogle",
+      "team": "LEE",
+      "position": "DEF",
+      "price": 4.9,
+      "xpts": 4.19,
+      "fixture": "HUL(A)"
+     },
+     {
+      "element": 115,
+      "name": "De Cuyper",
+      "team": "BHA",
+      "position": "DEF",
+      "price": 5.8,
+      "xpts": 3.76,
+      "fixture": "TOT(A)"
+     },
+     {
+      "element": 40,
+      "name": "Rogers",
+      "team": "CHE",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.8,
+      "fixture": "IPS(A)"
+     },
+     {
+      "element": 480,
+      "name": "Gibbs-White",
+      "team": "NFO",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.27,
+      "fixture": "NEW(A)"
+     },
+     {
+      "element": 95,
+      "name": "O.Dango",
+      "team": "BRE",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.24,
+      "fixture": "COV(A)"
+     },
+     {
+      "element": 15,
+      "name": "\u00d8degaard",
+      "team": "ARS",
+      "position": "MID",
+      "price": 6.8,
+      "xpts": 4.06,
+      "fixture": "FUL(A)"
+     },
+     {
+      "element": 411,
+      "name": "Haaland",
+      "team": "MCI",
+      "position": "FWD",
+      "price": 15.9,
+      "xpts": 5.86,
+      "fixture": "EVE(A)"
+     },
+     {
+      "element": 346,
+      "name": "Calvert-Lewin",
+      "team": "LEE",
+      "position": "FWD",
+      "price": 6.5,
+      "xpts": 5.34,
+      "fixture": "HUL(A)"
+     },
+     {
+      "element": 249,
+      "name": "Barry",
+      "team": "EVE",
+      "position": "FWD",
+      "price": 5.7,
+      "xpts": 4.05,
+      "fixture": "MCI(H)"
+     }
+    ],
+    "bench": [
+     {
+      "element": 109,
+      "name": "Verbruggen",
+      "team": "BHA",
+      "position": "GKP",
+      "price": 5.0,
+      "xpts": 2.95,
+      "fixture": "TOT(A)"
+     },
+     {
+      "element": 124,
+      "name": "Gro\u00df",
+      "team": "BHA",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.01,
+      "fixture": "TOT(A)"
+     },
+     {
+      "element": 449,
+      "name": "Hall",
+      "team": "NEW",
+      "position": "DEF",
+      "price": 5.2,
+      "xpts": 3.65,
+      "fixture": "NFO(H)"
+     },
+     {
+      "element": 362,
+      "name": "Jacquet",
+      "team": "LIV",
+      "position": "DEF",
+      "price": 5.3,
+      "xpts": 3.04,
+      "fixture": "AVL(A)"
+     }
+    ],
+    "captain": {
+     "element": 411,
+     "name": "Haaland",
+     "team": "MCI",
+     "position": "FWD",
+     "price": 15.9,
+     "xpts": 5.86,
+     "fixture": "EVE(A)"
+    },
+    "vice": {
+     "element": 346,
+     "name": "Calvert-Lewin",
+     "team": "LEE",
+     "position": "FWD",
+     "price": 6.5,
+     "xpts": 5.34,
+     "fixture": "HUL(A)"
+    }
+   },
+   {
+    "gw": 19,
+    "chip": null,
+    "xpts": 56.65,
+    "hits": 0,
+    "free_transfers": 2,
+    "bank": 0.1,
+    "transfers_in": [
+     {
+      "element": 366,
+      "name": "Wirtz",
+      "team": "LIV",
+      "position": "MID",
+      "price": 8.1,
+      "xpts": 5.63,
+      "fixture": "COV(H)"
+     }
+    ],
+    "transfers_out": [
+     {
+      "element": 40,
+      "name": "Rogers",
+      "team": "CHE",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.08,
+      "fixture": "NEW(H)"
+     }
+    ],
+    "lineup": [
+     {
+      "element": 1,
+      "name": "Raya",
+      "team": "ARS",
+      "position": "GKP",
+      "price": 6.2,
+      "xpts": 3.51,
+      "fixture": "IPS(H)"
+     },
+     {
+      "element": 115,
+      "name": "De Cuyper",
+      "team": "BHA",
+      "position": "DEF",
+      "price": 5.8,
+      "xpts": 4.38,
+      "fixture": "MUN(H)"
+     },
+     {
+      "element": 334,
+      "name": "Muharemovi\u0107",
+      "team": "LEE",
+      "position": "DEF",
+      "price": 5.5,
+      "xpts": 4.33,
+      "fixture": "EVE(H)"
+     },
+     {
+      "element": 362,
+      "name": "Jacquet",
+      "team": "LIV",
+      "position": "DEF",
+      "price": 5.3,
+      "xpts": 3.99,
+      "fixture": "COV(H)"
+     },
+     {
+      "element": 366,
+      "name": "Wirtz",
+      "team": "LIV",
+      "position": "MID",
+      "price": 8.1,
+      "xpts": 5.63,
+      "fixture": "COV(H)"
+     },
+     {
+      "element": 480,
+      "name": "Gibbs-White",
+      "team": "NFO",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.94,
+      "fixture": "FUL(H)"
+     },
+     {
+      "element": 124,
+      "name": "Gro\u00df",
+      "team": "BHA",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.74,
+      "fixture": "MUN(H)"
+     },
+     {
+      "element": 15,
+      "name": "\u00d8degaard",
+      "team": "ARS",
+      "position": "MID",
+      "price": 6.8,
+      "xpts": 4.63,
+      "fixture": "IPS(H)"
+     },
+     {
+      "element": 95,
+      "name": "O.Dango",
+      "team": "BRE",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.26,
+      "fixture": "CRY(H)"
+     },
+     {
+      "element": 411,
+      "name": "Haaland",
+      "team": "MCI",
+      "position": "FWD",
+      "price": 15.9,
+      "xpts": 5.35,
+      "fixture": "TOT(H)"
+     },
+     {
+      "element": 346,
+      "name": "Calvert-Lewin",
+      "team": "LEE",
+      "position": "FWD",
+      "price": 6.5,
+      "xpts": 5.26,
+      "fixture": "EVE(H)"
+     }
+    ],
+    "bench": [
+     {
+      "element": 109,
+      "name": "Verbruggen",
+      "team": "BHA",
+      "position": "GKP",
+      "price": 5.0,
+      "xpts": 2.94,
+      "fixture": "MUN(H)"
+     },
+     {
+      "element": 330,
+      "name": "Bogle",
+      "team": "LEE",
+      "position": "DEF",
+      "price": 4.9,
+      "xpts": 3.96,
+      "fixture": "EVE(H)"
+     },
+     {
+      "element": 249,
+      "name": "Barry",
+      "team": "EVE",
+      "position": "FWD",
+      "price": 5.7,
+      "xpts": 3.39,
+      "fixture": "LEE(A)"
+     },
+     {
+      "element": 449,
+      "name": "Hall",
+      "team": "NEW",
+      "position": "DEF",
+      "price": 5.2,
+      "xpts": 2.8,
+      "fixture": "CHE(A)"
+     }
+    ],
+    "captain": {
+     "element": 366,
+     "name": "Wirtz",
+     "team": "LIV",
+     "position": "MID",
+     "price": 8.1,
+     "xpts": 5.63,
+     "fixture": "COV(H)"
+    },
+    "vice": {
+     "element": 411,
+     "name": "Haaland",
+     "team": "MCI",
+     "position": "FWD",
+     "price": 15.9,
+     "xpts": 5.35,
+     "fixture": "TOT(H)"
+    }
+   },
+   {
+    "gw": 20,
+    "chip": null,
+    "xpts": 51.33,
+    "hits": 0,
+    "free_transfers": 2,
+    "bank": 3.5,
+    "transfers_in": [
+     {
+      "element": 166,
+      "name": "N.Jackson",
+      "team": "AVL",
+      "position": "FWD",
+      "price": 7.0,
+      "xpts": 4.36,
+      "fixture": "EVE(A)"
+     },
+     {
+      "element": 426,
+      "name": "B.Fernandes",
+      "team": "MUN",
+      "position": "MID",
+      "price": 11.7,
+      "xpts": 5.32,
+      "fixture": "NEW(H)"
+     }
+    ],
+    "transfers_out": [
+     {
+      "element": 95,
+      "name": "O.Dango",
+      "team": "BRE",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 2.84,
+      "fixture": "ARS(A)"
+     },
+     {
+      "element": 411,
+      "name": "Haaland",
+      "team": "MCI",
+      "position": "FWD",
+      "price": 15.9,
+      "xpts": 4.43,
+      "fixture": "LEE(A)"
+     }
+    ],
+    "lineup": [
+     {
+      "element": 1,
+      "name": "Raya",
+      "team": "ARS",
+      "position": "GKP",
+      "price": 6.2,
+      "xpts": 3.03,
+      "fixture": "BRE(H)"
+     },
+     {
+      "element": 115,
+      "name": "De Cuyper",
+      "team": "BHA",
+      "position": "DEF",
+      "price": 5.8,
+      "xpts": 4.15,
+      "fixture": "BOU(H)"
+     },
+     {
+      "element": 362,
+      "name": "Jacquet",
+      "team": "LIV",
+      "position": "DEF",
+      "price": 5.3,
+      "xpts": 3.5,
+      "fixture": "SUN(A)"
+     },
+     {
+      "element": 334,
+      "name": "Muharemovi\u0107",
+      "team": "LEE",
+      "position": "DEF",
+      "price": 5.5,
+      "xpts": 3.45,
+      "fixture": "MCI(H)"
+     },
+     {
+      "element": 426,
+      "name": "B.Fernandes",
+      "team": "MUN",
+      "position": "MID",
+      "price": 11.7,
+      "xpts": 5.32,
+      "fixture": "NEW(H)"
+     },
+     {
+      "element": 480,
+      "name": "Gibbs-White",
+      "team": "NFO",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.92,
+      "fixture": "HUL(H)"
+     },
+     {
+      "element": 366,
+      "name": "Wirtz",
+      "team": "LIV",
+      "position": "MID",
+      "price": 8.1,
+      "xpts": 4.33,
+      "fixture": "SUN(A)"
+     },
+     {
+      "element": 124,
+      "name": "Gro\u00df",
+      "team": "BHA",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.29,
+      "fixture": "BOU(H)"
+     },
+     {
+      "element": 346,
+      "name": "Calvert-Lewin",
+      "team": "LEE",
+      "position": "FWD",
+      "price": 6.5,
+      "xpts": 4.39,
+      "fixture": "MCI(H)"
+     },
+     {
+      "element": 166,
+      "name": "N.Jackson",
+      "team": "AVL",
+      "position": "FWD",
+      "price": 7.0,
+      "xpts": 4.36,
+      "fixture": "EVE(A)"
+     },
+     {
+      "element": 249,
+      "name": "Barry",
+      "team": "EVE",
+      "position": "FWD",
+      "price": 5.7,
+      "xpts": 4.29,
+      "fixture": "AVL(H)"
+     }
+    ],
+    "bench": [
+     {
+      "element": 109,
+      "name": "Verbruggen",
+      "team": "BHA",
+      "position": "GKP",
+      "price": 5.0,
+      "xpts": 2.99,
+      "fixture": "BOU(H)"
+     },
+     {
+      "element": 15,
+      "name": "\u00d8degaard",
+      "team": "ARS",
+      "position": "MID",
+      "price": 6.8,
+      "xpts": 3.86,
+      "fixture": "BRE(H)"
+     },
+     {
+      "element": 330,
+      "name": "Bogle",
+      "team": "LEE",
+      "position": "DEF",
+      "price": 4.9,
+      "xpts": 2.91,
+      "fixture": "MCI(H)"
+     },
+     {
+      "element": 449,
+      "name": "Hall",
+      "team": "NEW",
+      "position": "DEF",
+      "price": 5.2,
+      "xpts": 2.84,
+      "fixture": "MUN(A)"
+     }
+    ],
+    "captain": {
+     "element": 426,
+     "name": "B.Fernandes",
+     "team": "MUN",
+     "position": "MID",
+     "price": 11.7,
+     "xpts": 5.32,
+     "fixture": "NEW(H)"
+    },
+    "vice": {
+     "element": 480,
+     "name": "Gibbs-White",
+     "team": "NFO",
+     "position": "MID",
+     "price": 8.0,
+     "xpts": 4.92,
+     "fixture": "HUL(H)"
+    }
+   }
+  ],
+  [
+   {
+    "gw": 18,
+    "chip": null,
+    "xpts": 54.87,
+    "hits": 0,
+    "free_transfers": 2,
+    "bank": 0.3,
+    "transfers_in": [
+     {
+      "element": 334,
+      "name": "Muharemovi\u0107",
+      "team": "LEE",
+      "position": "DEF",
+      "price": 5.5,
+      "xpts": 4.57,
+      "fixture": "HUL(A)"
+     },
+     {
+      "element": 566,
+      "name": "Silva",
+      "team": "BOU",
+      "position": "DEF",
+      "price": 5.3,
+      "xpts": 4.27,
+      "fixture": "CRY(A)"
+     }
+    ],
+    "transfers_out": [
+     {
+      "element": 8,
+      "name": "Calafiori",
+      "team": "ARS",
+      "position": "DEF",
+      "price": 5.5,
+      "xpts": 2.53,
+      "fixture": "FUL(A)"
+     },
+     {
+      "element": 449,
+      "name": "Hall",
+      "team": "NEW",
+      "position": "DEF",
+      "price": 5.2,
+      "xpts": 3.65,
+      "fixture": "NFO(H)"
+     }
+    ],
+    "lineup": [
+     {
+      "element": 1,
+      "name": "Raya",
+      "team": "ARS",
+      "position": "GKP",
+      "price": 6.2,
+      "xpts": 3.38,
+      "fixture": "FUL(A)"
+     },
+     {
+      "element": 334,
+      "name": "Muharemovi\u0107",
+      "team": "LEE",
+      "position": "DEF",
+      "price": 5.5,
+      "xpts": 4.57,
+      "fixture": "HUL(A)"
+     },
+     {
+      "element": 566,
+      "name": "Silva",
+      "team": "BOU",
+      "position": "DEF",
+      "price": 5.3,
+      "xpts": 4.27,
+      "fixture": "CRY(A)"
+     },
+     {
+      "element": 330,
+      "name": "Bogle",
+      "team": "LEE",
+      "position": "DEF",
+      "price": 4.9,
+      "xpts": 4.19,
+      "fixture": "HUL(A)"
+     },
+     {
+      "element": 40,
+      "name": "Rogers",
+      "team": "CHE",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.8,
+      "fixture": "IPS(A)"
+     },
+     {
+      "element": 480,
+      "name": "Gibbs-White",
+      "team": "NFO",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.27,
+      "fixture": "NEW(A)"
+     },
+     {
+      "element": 95,
+      "name": "O.Dango",
+      "team": "BRE",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.24,
+      "fixture": "COV(A)"
+     },
+     {
+      "element": 15,
+      "name": "\u00d8degaard",
+      "team": "ARS",
+      "position": "MID",
+      "price": 6.8,
+      "xpts": 4.06,
+      "fixture": "FUL(A)"
+     },
+     {
+      "element": 411,
+      "name": "Haaland",
+      "team": "MCI",
+      "position": "FWD",
+      "price": 15.9,
+      "xpts": 5.86,
+      "fixture": "EVE(A)"
+     },
+     {
+      "element": 346,
+      "name": "Calvert-Lewin",
+      "team": "LEE",
+      "position": "FWD",
+      "price": 6.5,
+      "xpts": 5.34,
+      "fixture": "HUL(A)"
+     },
+     {
+      "element": 249,
+      "name": "Barry",
+      "team": "EVE",
+      "position": "FWD",
+      "price": 5.7,
+      "xpts": 4.05,
+      "fixture": "MCI(H)"
+     }
+    ],
+    "bench": [
+     {
+      "element": 109,
+      "name": "Verbruggen",
+      "team": "BHA",
+      "position": "GKP",
+      "price": 5.0,
+      "xpts": 2.95,
+      "fixture": "TOT(A)"
+     },
+     {
+      "element": 124,
+      "name": "Gro\u00df",
+      "team": "BHA",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.01,
+      "fixture": "TOT(A)"
+     },
+     {
+      "element": 115,
+      "name": "De Cuyper",
+      "team": "BHA",
+      "position": "DEF",
+      "price": 5.8,
+      "xpts": 3.76,
+      "fixture": "TOT(A)"
+     },
+     {
+      "element": 362,
+      "name": "Jacquet",
+      "team": "LIV",
+      "position": "DEF",
+      "price": 5.3,
+      "xpts": 3.04,
+      "fixture": "AVL(A)"
+     }
+    ],
+    "captain": {
+     "element": 411,
+     "name": "Haaland",
+     "team": "MCI",
+     "position": "FWD",
+     "price": 15.9,
+     "xpts": 5.86,
+     "fixture": "EVE(A)"
+    },
+    "vice": {
+     "element": 346,
+     "name": "Calvert-Lewin",
+     "team": "LEE",
+     "position": "FWD",
+     "price": 6.5,
+     "xpts": 5.34,
+     "fixture": "HUL(A)"
+    }
+   },
+   {
+    "gw": 19,
+    "chip": null,
+    "xpts": 56.65,
+    "hits": 0,
+    "free_transfers": 1,
+    "bank": 0.0,
+    "transfers_in": [
+     {
+      "element": 366,
+      "name": "Wirtz",
+      "team": "LIV",
+      "position": "MID",
+      "price": 8.1,
+      "xpts": 5.63,
+      "fixture": "COV(H)"
+     }
+    ],
+    "transfers_out": [
+     {
+      "element": 40,
+      "name": "Rogers",
+      "team": "CHE",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.08,
+      "fixture": "NEW(H)"
+     }
+    ],
+    "lineup": [
+     {
+      "element": 1,
+      "name": "Raya",
+      "team": "ARS",
+      "position": "GKP",
+      "price": 6.2,
+      "xpts": 3.51,
+      "fixture": "IPS(H)"
+     },
+     {
+      "element": 115,
+      "name": "De Cuyper",
+      "team": "BHA",
+      "position": "DEF",
+      "price": 5.8,
+      "xpts": 4.38,
+      "fixture": "MUN(H)"
+     },
+     {
+      "element": 334,
+      "name": "Muharemovi\u0107",
+      "team": "LEE",
+      "position": "DEF",
+      "price": 5.5,
+      "xpts": 4.33,
+      "fixture": "EVE(H)"
+     },
+     {
+      "element": 362,
+      "name": "Jacquet",
+      "team": "LIV",
+      "position": "DEF",
+      "price": 5.3,
+      "xpts": 3.99,
+      "fixture": "COV(H)"
+     },
+     {
+      "element": 366,
+      "name": "Wirtz",
+      "team": "LIV",
+      "position": "MID",
+      "price": 8.1,
+      "xpts": 5.63,
+      "fixture": "COV(H)"
+     },
+     {
+      "element": 480,
+      "name": "Gibbs-White",
+      "team": "NFO",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.94,
+      "fixture": "FUL(H)"
+     },
+     {
+      "element": 124,
+      "name": "Gro\u00df",
+      "team": "BHA",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.74,
+      "fixture": "MUN(H)"
+     },
+     {
+      "element": 15,
+      "name": "\u00d8degaard",
+      "team": "ARS",
+      "position": "MID",
+      "price": 6.8,
+      "xpts": 4.63,
+      "fixture": "IPS(H)"
+     },
+     {
+      "element": 95,
+      "name": "O.Dango",
+      "team": "BRE",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.26,
+      "fixture": "CRY(H)"
+     },
+     {
+      "element": 411,
+      "name": "Haaland",
+      "team": "MCI",
+      "position": "FWD",
+      "price": 15.9,
+      "xpts": 5.35,
+      "fixture": "TOT(H)"
+     },
+     {
+      "element": 346,
+      "name": "Calvert-Lewin",
+      "team": "LEE",
+      "position": "FWD",
+      "price": 6.5,
+      "xpts": 5.26,
+      "fixture": "EVE(H)"
+     }
+    ],
+    "bench": [
+     {
+      "element": 109,
+      "name": "Verbruggen",
+      "team": "BHA",
+      "position": "GKP",
+      "price": 5.0,
+      "xpts": 2.94,
+      "fixture": "MUN(H)"
+     },
+     {
+      "element": 330,
+      "name": "Bogle",
+      "team": "LEE",
+      "position": "DEF",
+      "price": 4.9,
+      "xpts": 3.96,
+      "fixture": "EVE(H)"
+     },
+     {
+      "element": 566,
+      "name": "Silva",
+      "team": "BOU",
+      "position": "DEF",
+      "price": 5.3,
+      "xpts": 3.9,
+      "fixture": "AVL(H)"
+     },
+     {
+      "element": 249,
+      "name": "Barry",
+      "team": "EVE",
+      "position": "FWD",
+      "price": 5.7,
+      "xpts": 3.39,
+      "fixture": "LEE(A)"
+     }
+    ],
+    "captain": {
+     "element": 366,
+     "name": "Wirtz",
+     "team": "LIV",
+     "position": "MID",
+     "price": 8.1,
+     "xpts": 5.63,
+     "fixture": "COV(H)"
+    },
+    "vice": {
+     "element": 411,
+     "name": "Haaland",
+     "team": "MCI",
+     "position": "FWD",
+     "price": 15.9,
+     "xpts": 5.35,
+     "fixture": "TOT(H)"
+    }
+   },
+   {
+    "gw": 20,
+    "chip": null,
+    "xpts": 49.55,
+    "hits": 0,
+    "free_transfers": 1,
+    "bank": 0.0,
+    "transfers_in": [],
+    "transfers_out": [],
+    "lineup": [
+     {
+      "element": 1,
+      "name": "Raya",
+      "team": "ARS",
+      "position": "GKP",
+      "price": 6.2,
+      "xpts": 3.03,
+      "fixture": "BRE(H)"
+     },
+     {
+      "element": 115,
+      "name": "De Cuyper",
+      "team": "BHA",
+      "position": "DEF",
+      "price": 5.8,
+      "xpts": 4.15,
+      "fixture": "BOU(H)"
+     },
+     {
+      "element": 362,
+      "name": "Jacquet",
+      "team": "LIV",
+      "position": "DEF",
+      "price": 5.3,
+      "xpts": 3.5,
+      "fixture": "SUN(A)"
+     },
+     {
+      "element": 334,
+      "name": "Muharemovi\u0107",
+      "team": "LEE",
+      "position": "DEF",
+      "price": 5.5,
+      "xpts": 3.45,
+      "fixture": "MCI(H)"
+     },
+     {
+      "element": 480,
+      "name": "Gibbs-White",
+      "team": "NFO",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.92,
+      "fixture": "HUL(H)"
+     },
+     {
+      "element": 366,
+      "name": "Wirtz",
+      "team": "LIV",
+      "position": "MID",
+      "price": 8.1,
+      "xpts": 4.33,
+      "fixture": "SUN(A)"
+     },
+     {
+      "element": 124,
+      "name": "Gro\u00df",
+      "team": "BHA",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.29,
+      "fixture": "BOU(H)"
+     },
+     {
+      "element": 15,
+      "name": "\u00d8degaard",
+      "team": "ARS",
+      "position": "MID",
+      "price": 6.8,
+      "xpts": 3.86,
+      "fixture": "BRE(H)"
+     },
+     {
+      "element": 411,
+      "name": "Haaland",
+      "team": "MCI",
+      "position": "FWD",
+      "price": 15.9,
+      "xpts": 4.43,
+      "fixture": "LEE(A)"
+     },
+     {
+      "element": 346,
+      "name": "Calvert-Lewin",
+      "team": "LEE",
+      "position": "FWD",
+      "price": 6.5,
+      "xpts": 4.39,
+      "fixture": "MCI(H)"
+     },
+     {
+      "element": 249,
+      "name": "Barry",
+      "team": "EVE",
+      "position": "FWD",
+      "price": 5.7,
+      "xpts": 4.29,
+      "fixture": "AVL(H)"
+     }
+    ],
+    "bench": [
+     {
+      "element": 109,
+      "name": "Verbruggen",
+      "team": "BHA",
+      "position": "GKP",
+      "price": 5.0,
+      "xpts": 2.99,
+      "fixture": "BOU(H)"
+     },
+     {
+      "element": 566,
+      "name": "Silva",
+      "team": "BOU",
+      "position": "DEF",
+      "price": 5.3,
+      "xpts": 3.27,
+      "fixture": "BHA(A)"
+     },
+     {
+      "element": 330,
+      "name": "Bogle",
+      "team": "LEE",
+      "position": "DEF",
+      "price": 4.9,
+      "xpts": 2.91,
+      "fixture": "MCI(H)"
+     },
+     {
+      "element": 95,
+      "name": "O.Dango",
+      "team": "BRE",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 2.84,
+      "fixture": "ARS(A)"
+     }
+    ],
+    "captain": {
+     "element": 480,
+     "name": "Gibbs-White",
+     "team": "NFO",
+     "position": "MID",
+     "price": 8.0,
+     "xpts": 4.92,
+     "fixture": "HUL(H)"
+    },
+    "vice": {
+     "element": 411,
+     "name": "Haaland",
+     "team": "MCI",
+     "position": "FWD",
+     "price": 15.9,
+     "xpts": 4.43,
+     "fixture": "LEE(A)"
+    }
+   }
+  ],
+  [
+   {
+    "gw": 18,
+    "chip": null,
+    "xpts": 54.73,
+    "hits": 0,
+    "free_transfers": 2,
+    "bank": 2.9,
+    "transfers_in": [
+     {
+      "element": 106,
+      "name": "Thiago",
+      "team": "BRE",
+      "position": "FWD",
+      "price": 7.9,
+      "xpts": 5.01,
+      "fixture": "COV(A)"
+     },
+     {
+      "element": 426,
+      "name": "B.Fernandes",
+      "team": "MUN",
+      "position": "MID",
+      "price": 11.7,
+      "xpts": 6.11,
+      "fixture": "SUN(H)"
+     }
+    ],
+    "transfers_out": [
+     {
+      "element": 95,
+      "name": "O.Dango",
+      "team": "BRE",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.24,
+      "fixture": "COV(A)"
+     },
+     {
+      "element": 411,
+      "name": "Haaland",
+      "team": "MCI",
+      "position": "FWD",
+      "price": 15.9,
+      "xpts": 5.86,
+      "fixture": "EVE(A)"
+     }
+    ],
+    "lineup": [
+     {
+      "element": 1,
+      "name": "Raya",
+      "team": "ARS",
+      "position": "GKP",
+      "price": 6.2,
+      "xpts": 3.38,
+      "fixture": "FUL(A)"
+     },
+     {
+      "element": 330,
+      "name": "Bogle",
+      "team": "LEE",
+      "position": "DEF",
+      "price": 4.9,
+      "xpts": 4.19,
+      "fixture": "HUL(A)"
+     },
+     {
+      "element": 115,
+      "name": "De Cuyper",
+      "team": "BHA",
+      "position": "DEF",
+      "price": 5.8,
+      "xpts": 3.76,
+      "fixture": "TOT(A)"
+     },
+     {
+      "element": 449,
+      "name": "Hall",
+      "team": "NEW",
+      "position": "DEF",
+      "price": 5.2,
+      "xpts": 3.65,
+      "fixture": "NFO(H)"
+     },
+     {
+      "element": 426,
+      "name": "B.Fernandes",
+      "team": "MUN",
+      "position": "MID",
+      "price": 11.7,
+      "xpts": 6.11,
+      "fixture": "SUN(H)"
+     },
+     {
+      "element": 40,
+      "name": "Rogers",
+      "team": "CHE",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.8,
+      "fixture": "IPS(A)"
+     },
+     {
+      "element": 480,
+      "name": "Gibbs-White",
+      "team": "NFO",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.27,
+      "fixture": "NEW(A)"
+     },
+     {
+      "element": 15,
+      "name": "\u00d8degaard",
+      "team": "ARS",
+      "position": "MID",
+      "price": 6.8,
+      "xpts": 4.06,
+      "fixture": "FUL(A)"
+     },
+     {
+      "element": 346,
+      "name": "Calvert-Lewin",
+      "team": "LEE",
+      "position": "FWD",
+      "price": 6.5,
+      "xpts": 5.34,
+      "fixture": "HUL(A)"
+     },
+     {
+      "element": 106,
+      "name": "Thiago",
+      "team": "BRE",
+      "position": "FWD",
+      "price": 7.9,
+      "xpts": 5.01,
+      "fixture": "COV(A)"
+     },
+     {
+      "element": 249,
+      "name": "Barry",
+      "team": "EVE",
+      "position": "FWD",
+      "price": 5.7,
+      "xpts": 4.05,
+      "fixture": "MCI(H)"
+     }
+    ],
+    "bench": [
+     {
+      "element": 109,
+      "name": "Verbruggen",
+      "team": "BHA",
+      "position": "GKP",
+      "price": 5.0,
+      "xpts": 2.95,
+      "fixture": "TOT(A)"
+     },
+     {
+      "element": 124,
+      "name": "Gro\u00df",
+      "team": "BHA",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.01,
+      "fixture": "TOT(A)"
+     },
+     {
+      "element": 362,
+      "name": "Jacquet",
+      "team": "LIV",
+      "position": "DEF",
+      "price": 5.3,
+      "xpts": 3.04,
+      "fixture": "AVL(A)"
+     },
+     {
+      "element": 8,
+      "name": "Calafiori",
+      "team": "ARS",
+      "position": "DEF",
+      "price": 5.5,
+      "xpts": 2.53,
+      "fixture": "FUL(A)"
+     }
+    ],
+    "captain": {
+     "element": 426,
+     "name": "B.Fernandes",
+     "team": "MUN",
+     "position": "MID",
+     "price": 11.7,
+     "xpts": 6.11,
+     "fixture": "SUN(H)"
+    },
+    "vice": {
+     "element": 346,
+     "name": "Calvert-Lewin",
+     "team": "LEE",
+     "position": "FWD",
+     "price": 6.5,
+     "xpts": 5.34,
+     "fixture": "HUL(A)"
+    }
+   },
+   {
+    "gw": 19,
+    "chip": null,
+    "xpts": 56.28,
+    "hits": 0,
+    "free_transfers": 1,
+    "bank": 2.6,
+    "transfers_in": [
+     {
+      "element": 366,
+      "name": "Wirtz",
+      "team": "LIV",
+      "position": "MID",
+      "price": 8.1,
+      "xpts": 5.63,
+      "fixture": "COV(H)"
+     }
+    ],
+    "transfers_out": [
+     {
+      "element": 40,
+      "name": "Rogers",
+      "team": "CHE",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.08,
+      "fixture": "NEW(H)"
+     }
+    ],
+    "lineup": [
+     {
+      "element": 1,
+      "name": "Raya",
+      "team": "ARS",
+      "position": "GKP",
+      "price": 6.2,
+      "xpts": 3.51,
+      "fixture": "IPS(H)"
+     },
+     {
+      "element": 115,
+      "name": "De Cuyper",
+      "team": "BHA",
+      "position": "DEF",
+      "price": 5.8,
+      "xpts": 4.38,
+      "fixture": "MUN(H)"
+     },
+     {
+      "element": 362,
+      "name": "Jacquet",
+      "team": "LIV",
+      "position": "DEF",
+      "price": 5.3,
+      "xpts": 3.99,
+      "fixture": "COV(H)"
+     },
+     {
+      "element": 330,
+      "name": "Bogle",
+      "team": "LEE",
+      "position": "DEF",
+      "price": 4.9,
+      "xpts": 3.96,
+      "fixture": "EVE(H)"
+     },
+     {
+      "element": 366,
+      "name": "Wirtz",
+      "team": "LIV",
+      "position": "MID",
+      "price": 8.1,
+      "xpts": 5.63,
+      "fixture": "COV(H)"
+     },
+     {
+      "element": 480,
+      "name": "Gibbs-White",
+      "team": "NFO",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.94,
+      "fixture": "FUL(H)"
+     },
+     {
+      "element": 124,
+      "name": "Gro\u00df",
+      "team": "BHA",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.74,
+      "fixture": "MUN(H)"
+     },
+     {
+      "element": 15,
+      "name": "\u00d8degaard",
+      "team": "ARS",
+      "position": "MID",
+      "price": 6.8,
+      "xpts": 4.63,
+      "fixture": "IPS(H)"
+     },
+     {
+      "element": 426,
+      "name": "B.Fernandes",
+      "team": "MUN",
+      "position": "MID",
+      "price": 11.7,
+      "xpts": 4.44,
+      "fixture": "BHA(A)"
+     },
+     {
+      "element": 346,
+      "name": "Calvert-Lewin",
+      "team": "LEE",
+      "position": "FWD",
+      "price": 6.5,
+      "xpts": 5.26,
+      "fixture": "EVE(H)"
+     },
+     {
+      "element": 106,
+      "name": "Thiago",
+      "team": "BRE",
+      "position": "FWD",
+      "price": 7.9,
+      "xpts": 5.18,
+      "fixture": "CRY(H)"
+     }
+    ],
+    "bench": [
+     {
+      "element": 109,
+      "name": "Verbruggen",
+      "team": "BHA",
+      "position": "GKP",
+      "price": 5.0,
+      "xpts": 2.94,
+      "fixture": "MUN(H)"
+     },
+     {
+      "element": 249,
+      "name": "Barry",
+      "team": "EVE",
+      "position": "FWD",
+      "price": 5.7,
+      "xpts": 3.39,
+      "fixture": "LEE(A)"
+     },
+     {
+      "element": 8,
+      "name": "Calafiori",
+      "team": "ARS",
+      "position": "DEF",
+      "price": 5.5,
+      "xpts": 2.93,
+      "fixture": "IPS(H)"
+     },
+     {
+      "element": 449,
+      "name": "Hall",
+      "team": "NEW",
+      "position": "DEF",
+      "price": 5.2,
+      "xpts": 2.8,
+      "fixture": "CHE(A)"
+     }
+    ],
+    "captain": {
+     "element": 366,
+     "name": "Wirtz",
+     "team": "LIV",
+     "position": "MID",
+     "price": 8.1,
+     "xpts": 5.63,
+     "fixture": "COV(H)"
+    },
+    "vice": {
+     "element": 346,
+     "name": "Calvert-Lewin",
+     "team": "LEE",
+     "position": "FWD",
+     "price": 6.5,
+     "xpts": 5.26,
+     "fixture": "EVE(H)"
+    }
+   },
+   {
+    "gw": 20,
+    "chip": null,
+    "xpts": 50.29,
+    "hits": 0,
+    "free_transfers": 1,
+    "bank": 2.6,
+    "transfers_in": [],
+    "transfers_out": [],
+    "lineup": [
+     {
+      "element": 1,
+      "name": "Raya",
+      "team": "ARS",
+      "position": "GKP",
+      "price": 6.2,
+      "xpts": 3.03,
+      "fixture": "BRE(H)"
+     },
+     {
+      "element": 115,
+      "name": "De Cuyper",
+      "team": "BHA",
+      "position": "DEF",
+      "price": 5.8,
+      "xpts": 4.15,
+      "fixture": "BOU(H)"
+     },
+     {
+      "element": 362,
+      "name": "Jacquet",
+      "team": "LIV",
+      "position": "DEF",
+      "price": 5.3,
+      "xpts": 3.5,
+      "fixture": "SUN(A)"
+     },
+     {
+      "element": 330,
+      "name": "Bogle",
+      "team": "LEE",
+      "position": "DEF",
+      "price": 4.9,
+      "xpts": 2.91,
+      "fixture": "MCI(H)"
+     },
+     {
+      "element": 426,
+      "name": "B.Fernandes",
+      "team": "MUN",
+      "position": "MID",
+      "price": 11.7,
+      "xpts": 5.32,
+      "fixture": "NEW(H)"
+     },
+     {
+      "element": 480,
+      "name": "Gibbs-White",
+      "team": "NFO",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.92,
+      "fixture": "HUL(H)"
+     },
+     {
+      "element": 366,
+      "name": "Wirtz",
+      "team": "LIV",
+      "position": "MID",
+      "price": 8.1,
+      "xpts": 4.33,
+      "fixture": "SUN(A)"
+     },
+     {
+      "element": 124,
+      "name": "Gro\u00df",
+      "team": "BHA",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.29,
+      "fixture": "BOU(H)"
+     },
+     {
+      "element": 15,
+      "name": "\u00d8degaard",
+      "team": "ARS",
+      "position": "MID",
+      "price": 6.8,
+      "xpts": 3.86,
+      "fixture": "BRE(H)"
+     },
+     {
+      "element": 346,
+      "name": "Calvert-Lewin",
+      "team": "LEE",
+      "position": "FWD",
+      "price": 6.5,
+      "xpts": 4.39,
+      "fixture": "MCI(H)"
+     },
+     {
+      "element": 249,
+      "name": "Barry",
+      "team": "EVE",
+      "position": "FWD",
+      "price": 5.7,
+      "xpts": 4.29,
+      "fixture": "AVL(H)"
+     }
+    ],
+    "bench": [
+     {
+      "element": 109,
+      "name": "Verbruggen",
+      "team": "BHA",
+      "position": "GKP",
+      "price": 5.0,
+      "xpts": 2.99,
+      "fixture": "BOU(H)"
+     },
+     {
+      "element": 106,
+      "name": "Thiago",
+      "team": "BRE",
+      "position": "FWD",
+      "price": 7.9,
+      "xpts": 3.26,
+      "fixture": "ARS(A)"
+     },
+     {
+      "element": 449,
+      "name": "Hall",
+      "team": "NEW",
+      "position": "DEF",
+      "price": 5.2,
+      "xpts": 2.84,
+      "fixture": "MUN(A)"
+     },
+     {
+      "element": 8,
+      "name": "Calafiori",
+      "team": "ARS",
+      "position": "DEF",
+      "price": 5.5,
+      "xpts": 2.4,
+      "fixture": "BRE(H)"
+     }
+    ],
+    "captain": {
+     "element": 426,
+     "name": "B.Fernandes",
+     "team": "MUN",
+     "position": "MID",
+     "price": 11.7,
+     "xpts": 5.32,
+     "fixture": "NEW(H)"
+    },
+    "vice": {
+     "element": 480,
+     "name": "Gibbs-White",
+     "team": "NFO",
+     "position": "MID",
+     "price": 8.0,
+     "xpts": 4.92,
+     "fixture": "HUL(H)"
+    }
+   }
+  ],
+  [
+   {
+    "gw": 18,
+    "chip": null,
+    "xpts": 53.83,
+    "hits": 0,
+    "free_transfers": 2,
+    "bank": 4.1,
+    "transfers_in": [
+     {
+      "element": 79,
+      "name": "Evanilson",
+      "team": "BOU",
+      "position": "FWD",
+      "price": 6.7,
+      "xpts": 4.11,
+      "fixture": "CRY(A)"
+     },
+     {
+      "element": 426,
+      "name": "B.Fernandes",
+      "team": "MUN",
+      "position": "MID",
+      "price": 11.7,
+      "xpts": 6.11,
+      "fixture": "SUN(H)"
+     }
+    ],
+    "transfers_out": [
+     {
+      "element": 95,
+      "name": "O.Dango",
+      "team": "BRE",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.24,
+      "fixture": "COV(A)"
+     },
+     {
+      "element": 411,
+      "name": "Haaland",
+      "team": "MCI",
+      "position": "FWD",
+      "price": 15.9,
+      "xpts": 5.86,
+      "fixture": "EVE(A)"
+     }
+    ],
+    "lineup": [
+     {
+      "element": 1,
+      "name": "Raya",
+      "team": "ARS",
+      "position": "GKP",
+      "price": 6.2,
+      "xpts": 3.38,
+      "fixture": "FUL(A)"
+     },
+     {
+      "element": 330,
+      "name": "Bogle",
+      "team": "LEE",
+      "position": "DEF",
+      "price": 4.9,
+      "xpts": 4.19,
+      "fixture": "HUL(A)"
+     },
+     {
+      "element": 115,
+      "name": "De Cuyper",
+      "team": "BHA",
+      "position": "DEF",
+      "price": 5.8,
+      "xpts": 3.76,
+      "fixture": "TOT(A)"
+     },
+     {
+      "element": 449,
+      "name": "Hall",
+      "team": "NEW",
+      "position": "DEF",
+      "price": 5.2,
+      "xpts": 3.65,
+      "fixture": "NFO(H)"
+     },
+     {
+      "element": 426,
+      "name": "B.Fernandes",
+      "team": "MUN",
+      "position": "MID",
+      "price": 11.7,
+      "xpts": 6.11,
+      "fixture": "SUN(H)"
+     },
+     {
+      "element": 40,
+      "name": "Rogers",
+      "team": "CHE",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.8,
+      "fixture": "IPS(A)"
+     },
+     {
+      "element": 480,
+      "name": "Gibbs-White",
+      "team": "NFO",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.27,
+      "fixture": "NEW(A)"
+     },
+     {
+      "element": 15,
+      "name": "\u00d8degaard",
+      "team": "ARS",
+      "position": "MID",
+      "price": 6.8,
+      "xpts": 4.06,
+      "fixture": "FUL(A)"
+     },
+     {
+      "element": 346,
+      "name": "Calvert-Lewin",
+      "team": "LEE",
+      "position": "FWD",
+      "price": 6.5,
+      "xpts": 5.34,
+      "fixture": "HUL(A)"
+     },
+     {
+      "element": 79,
+      "name": "Evanilson",
+      "team": "BOU",
+      "position": "FWD",
+      "price": 6.7,
+      "xpts": 4.11,
+      "fixture": "CRY(A)"
+     },
+     {
+      "element": 249,
+      "name": "Barry",
+      "team": "EVE",
+      "position": "FWD",
+      "price": 5.7,
+      "xpts": 4.05,
+      "fixture": "MCI(H)"
+     }
+    ],
+    "bench": [
+     {
+      "element": 109,
+      "name": "Verbruggen",
+      "team": "BHA",
+      "position": "GKP",
+      "price": 5.0,
+      "xpts": 2.95,
+      "fixture": "TOT(A)"
+     },
+     {
+      "element": 124,
+      "name": "Gro\u00df",
+      "team": "BHA",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.01,
+      "fixture": "TOT(A)"
+     },
+     {
+      "element": 362,
+      "name": "Jacquet",
+      "team": "LIV",
+      "position": "DEF",
+      "price": 5.3,
+      "xpts": 3.04,
+      "fixture": "AVL(A)"
+     },
+     {
+      "element": 8,
+      "name": "Calafiori",
+      "team": "ARS",
+      "position": "DEF",
+      "price": 5.5,
+      "xpts": 2.53,
+      "fixture": "FUL(A)"
+     }
+    ],
+    "captain": {
+     "element": 426,
+     "name": "B.Fernandes",
+     "team": "MUN",
+     "position": "MID",
+     "price": 11.7,
+     "xpts": 6.11,
+     "fixture": "SUN(H)"
+    },
+    "vice": {
+     "element": 346,
+     "name": "Calvert-Lewin",
+     "team": "LEE",
+     "position": "FWD",
+     "price": 6.5,
+     "xpts": 5.34,
+     "fixture": "HUL(A)"
+    }
+   },
+   {
+    "gw": 19,
+    "chip": null,
+    "xpts": 54.98,
+    "hits": 0,
+    "free_transfers": 1,
+    "bank": 3.8,
+    "transfers_in": [
+     {
+      "element": 366,
+      "name": "Wirtz",
+      "team": "LIV",
+      "position": "MID",
+      "price": 8.1,
+      "xpts": 5.63,
+      "fixture": "COV(H)"
+     }
+    ],
+    "transfers_out": [
+     {
+      "element": 40,
+      "name": "Rogers",
+      "team": "CHE",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.08,
+      "fixture": "NEW(H)"
+     }
+    ],
+    "lineup": [
+     {
+      "element": 1,
+      "name": "Raya",
+      "team": "ARS",
+      "position": "GKP",
+      "price": 6.2,
+      "xpts": 3.51,
+      "fixture": "IPS(H)"
+     },
+     {
+      "element": 115,
+      "name": "De Cuyper",
+      "team": "BHA",
+      "position": "DEF",
+      "price": 5.8,
+      "xpts": 4.38,
+      "fixture": "MUN(H)"
+     },
+     {
+      "element": 362,
+      "name": "Jacquet",
+      "team": "LIV",
+      "position": "DEF",
+      "price": 5.3,
+      "xpts": 3.99,
+      "fixture": "COV(H)"
+     },
+     {
+      "element": 330,
+      "name": "Bogle",
+      "team": "LEE",
+      "position": "DEF",
+      "price": 4.9,
+      "xpts": 3.96,
+      "fixture": "EVE(H)"
+     },
+     {
+      "element": 366,
+      "name": "Wirtz",
+      "team": "LIV",
+      "position": "MID",
+      "price": 8.1,
+      "xpts": 5.63,
+      "fixture": "COV(H)"
+     },
+     {
+      "element": 480,
+      "name": "Gibbs-White",
+      "team": "NFO",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.94,
+      "fixture": "FUL(H)"
+     },
+     {
+      "element": 124,
+      "name": "Gro\u00df",
+      "team": "BHA",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.74,
+      "fixture": "MUN(H)"
+     },
+     {
+      "element": 15,
+      "name": "\u00d8degaard",
+      "team": "ARS",
+      "position": "MID",
+      "price": 6.8,
+      "xpts": 4.63,
+      "fixture": "IPS(H)"
+     },
+     {
+      "element": 426,
+      "name": "B.Fernandes",
+      "team": "MUN",
+      "position": "MID",
+      "price": 11.7,
+      "xpts": 4.44,
+      "fixture": "BHA(A)"
+     },
+     {
+      "element": 346,
+      "name": "Calvert-Lewin",
+      "team": "LEE",
+      "position": "FWD",
+      "price": 6.5,
+      "xpts": 5.26,
+      "fixture": "EVE(H)"
+     },
+     {
+      "element": 79,
+      "name": "Evanilson",
+      "team": "BOU",
+      "position": "FWD",
+      "price": 6.7,
+      "xpts": 3.88,
+      "fixture": "AVL(H)"
+     }
+    ],
+    "bench": [
+     {
+      "element": 109,
+      "name": "Verbruggen",
+      "team": "BHA",
+      "position": "GKP",
+      "price": 5.0,
+      "xpts": 2.94,
+      "fixture": "MUN(H)"
+     },
+     {
+      "element": 249,
+      "name": "Barry",
+      "team": "EVE",
+      "position": "FWD",
+      "price": 5.7,
+      "xpts": 3.39,
+      "fixture": "LEE(A)"
+     },
+     {
+      "element": 8,
+      "name": "Calafiori",
+      "team": "ARS",
+      "position": "DEF",
+      "price": 5.5,
+      "xpts": 2.93,
+      "fixture": "IPS(H)"
+     },
+     {
+      "element": 449,
+      "name": "Hall",
+      "team": "NEW",
+      "position": "DEF",
+      "price": 5.2,
+      "xpts": 2.8,
+      "fixture": "CHE(A)"
+     }
+    ],
+    "captain": {
+     "element": 366,
+     "name": "Wirtz",
+     "team": "LIV",
+     "position": "MID",
+     "price": 8.1,
+     "xpts": 5.63,
+     "fixture": "COV(H)"
+    },
+    "vice": {
+     "element": 346,
+     "name": "Calvert-Lewin",
+     "team": "LEE",
+     "position": "FWD",
+     "price": 6.5,
+     "xpts": 5.26,
+     "fixture": "EVE(H)"
+    }
+   },
+   {
+    "gw": 20,
+    "chip": null,
+    "xpts": 50.29,
+    "hits": 0,
+    "free_transfers": 1,
+    "bank": 3.8,
+    "transfers_in": [],
+    "transfers_out": [],
+    "lineup": [
+     {
+      "element": 1,
+      "name": "Raya",
+      "team": "ARS",
+      "position": "GKP",
+      "price": 6.2,
+      "xpts": 3.03,
+      "fixture": "BRE(H)"
+     },
+     {
+      "element": 115,
+      "name": "De Cuyper",
+      "team": "BHA",
+      "position": "DEF",
+      "price": 5.8,
+      "xpts": 4.15,
+      "fixture": "BOU(H)"
+     },
+     {
+      "element": 362,
+      "name": "Jacquet",
+      "team": "LIV",
+      "position": "DEF",
+      "price": 5.3,
+      "xpts": 3.5,
+      "fixture": "SUN(A)"
+     },
+     {
+      "element": 330,
+      "name": "Bogle",
+      "team": "LEE",
+      "position": "DEF",
+      "price": 4.9,
+      "xpts": 2.91,
+      "fixture": "MCI(H)"
+     },
+     {
+      "element": 426,
+      "name": "B.Fernandes",
+      "team": "MUN",
+      "position": "MID",
+      "price": 11.7,
+      "xpts": 5.32,
+      "fixture": "NEW(H)"
+     },
+     {
+      "element": 480,
+      "name": "Gibbs-White",
+      "team": "NFO",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.92,
+      "fixture": "HUL(H)"
+     },
+     {
+      "element": 366,
+      "name": "Wirtz",
+      "team": "LIV",
+      "position": "MID",
+      "price": 8.1,
+      "xpts": 4.33,
+      "fixture": "SUN(A)"
+     },
+     {
+      "element": 124,
+      "name": "Gro\u00df",
+      "team": "BHA",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.29,
+      "fixture": "BOU(H)"
+     },
+     {
+      "element": 15,
+      "name": "\u00d8degaard",
+      "team": "ARS",
+      "position": "MID",
+      "price": 6.8,
+      "xpts": 3.86,
+      "fixture": "BRE(H)"
+     },
+     {
+      "element": 346,
+      "name": "Calvert-Lewin",
+      "team": "LEE",
+      "position": "FWD",
+      "price": 6.5,
+      "xpts": 4.39,
+      "fixture": "MCI(H)"
+     },
+     {
+      "element": 249,
+      "name": "Barry",
+      "team": "EVE",
+      "position": "FWD",
+      "price": 5.7,
+      "xpts": 4.29,
+      "fixture": "AVL(H)"
+     }
+    ],
+    "bench": [
+     {
+      "element": 109,
+      "name": "Verbruggen",
+      "team": "BHA",
+      "position": "GKP",
+      "price": 5.0,
+      "xpts": 2.99,
+      "fixture": "BOU(H)"
+     },
+     {
+      "element": 79,
+      "name": "Evanilson",
+      "team": "BOU",
+      "position": "FWD",
+      "price": 6.7,
+      "xpts": 3.22,
+      "fixture": "BHA(A)"
+     },
+     {
+      "element": 449,
+      "name": "Hall",
+      "team": "NEW",
+      "position": "DEF",
+      "price": 5.2,
+      "xpts": 2.84,
+      "fixture": "MUN(A)"
+     },
+     {
+      "element": 8,
+      "name": "Calafiori",
+      "team": "ARS",
+      "position": "DEF",
+      "price": 5.5,
+      "xpts": 2.4,
+      "fixture": "BRE(H)"
+     }
+    ],
+    "captain": {
+     "element": 426,
+     "name": "B.Fernandes",
+     "team": "MUN",
+     "position": "MID",
+     "price": 11.7,
+     "xpts": 5.32,
+     "fixture": "NEW(H)"
+    },
+    "vice": {
+     "element": 480,
+     "name": "Gibbs-White",
+     "team": "NFO",
+     "position": "MID",
+     "price": 8.0,
+     "xpts": 4.92,
+     "fixture": "HUL(H)"
+    }
+   }
+  ],
+  [
+   {
+    "gw": 18,
+    "chip": null,
+    "xpts": 54.73,
+    "hits": 0,
+    "free_transfers": 2,
+    "bank": 2.9,
+    "transfers_in": [
+     {
+      "element": 106,
+      "name": "Thiago",
+      "team": "BRE",
+      "position": "FWD",
+      "price": 7.9,
+      "xpts": 5.01,
+      "fixture": "COV(A)"
+     },
+     {
+      "element": 426,
+      "name": "B.Fernandes",
+      "team": "MUN",
+      "position": "MID",
+      "price": 11.7,
+      "xpts": 6.11,
+      "fixture": "SUN(H)"
+     }
+    ],
+    "transfers_out": [
+     {
+      "element": 95,
+      "name": "O.Dango",
+      "team": "BRE",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.24,
+      "fixture": "COV(A)"
+     },
+     {
+      "element": 411,
+      "name": "Haaland",
+      "team": "MCI",
+      "position": "FWD",
+      "price": 15.9,
+      "xpts": 5.86,
+      "fixture": "EVE(A)"
+     }
+    ],
+    "lineup": [
+     {
+      "element": 1,
+      "name": "Raya",
+      "team": "ARS",
+      "position": "GKP",
+      "price": 6.2,
+      "xpts": 3.38,
+      "fixture": "FUL(A)"
+     },
+     {
+      "element": 330,
+      "name": "Bogle",
+      "team": "LEE",
+      "position": "DEF",
+      "price": 4.9,
+      "xpts": 4.19,
+      "fixture": "HUL(A)"
+     },
+     {
+      "element": 115,
+      "name": "De Cuyper",
+      "team": "BHA",
+      "position": "DEF",
+      "price": 5.8,
+      "xpts": 3.76,
+      "fixture": "TOT(A)"
+     },
+     {
+      "element": 449,
+      "name": "Hall",
+      "team": "NEW",
+      "position": "DEF",
+      "price": 5.2,
+      "xpts": 3.65,
+      "fixture": "NFO(H)"
+     },
+     {
+      "element": 426,
+      "name": "B.Fernandes",
+      "team": "MUN",
+      "position": "MID",
+      "price": 11.7,
+      "xpts": 6.11,
+      "fixture": "SUN(H)"
+     },
+     {
+      "element": 40,
+      "name": "Rogers",
+      "team": "CHE",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.8,
+      "fixture": "IPS(A)"
+     },
+     {
+      "element": 480,
+      "name": "Gibbs-White",
+      "team": "NFO",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.27,
+      "fixture": "NEW(A)"
+     },
+     {
+      "element": 15,
+      "name": "\u00d8degaard",
+      "team": "ARS",
+      "position": "MID",
+      "price": 6.8,
+      "xpts": 4.06,
+      "fixture": "FUL(A)"
+     },
+     {
+      "element": 346,
+      "name": "Calvert-Lewin",
+      "team": "LEE",
+      "position": "FWD",
+      "price": 6.5,
+      "xpts": 5.34,
+      "fixture": "HUL(A)"
+     },
+     {
+      "element": 106,
+      "name": "Thiago",
+      "team": "BRE",
+      "position": "FWD",
+      "price": 7.9,
+      "xpts": 5.01,
+      "fixture": "COV(A)"
+     },
+     {
+      "element": 249,
+      "name": "Barry",
+      "team": "EVE",
+      "position": "FWD",
+      "price": 5.7,
+      "xpts": 4.05,
+      "fixture": "MCI(H)"
+     }
+    ],
+    "bench": [
+     {
+      "element": 109,
+      "name": "Verbruggen",
+      "team": "BHA",
+      "position": "GKP",
+      "price": 5.0,
+      "xpts": 2.95,
+      "fixture": "TOT(A)"
+     },
+     {
+      "element": 124,
+      "name": "Gro\u00df",
+      "team": "BHA",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.01,
+      "fixture": "TOT(A)"
+     },
+     {
+      "element": 362,
+      "name": "Jacquet",
+      "team": "LIV",
+      "position": "DEF",
+      "price": 5.3,
+      "xpts": 3.04,
+      "fixture": "AVL(A)"
+     },
+     {
+      "element": 8,
+      "name": "Calafiori",
+      "team": "ARS",
+      "position": "DEF",
+      "price": 5.5,
+      "xpts": 2.53,
+      "fixture": "FUL(A)"
+     }
+    ],
+    "captain": {
+     "element": 426,
+     "name": "B.Fernandes",
+     "team": "MUN",
+     "position": "MID",
+     "price": 11.7,
+     "xpts": 6.11,
+     "fixture": "SUN(H)"
+    },
+    "vice": {
+     "element": 346,
+     "name": "Calvert-Lewin",
+     "team": "LEE",
+     "position": "FWD",
+     "price": 6.5,
+     "xpts": 5.34,
+     "fixture": "HUL(A)"
+    }
+   },
+   {
+    "gw": 19,
+    "chip": null,
+    "xpts": 56.28,
+    "hits": 0,
+    "free_transfers": 1,
+    "bank": 2.6,
+    "transfers_in": [
+     {
+      "element": 366,
+      "name": "Wirtz",
+      "team": "LIV",
+      "position": "MID",
+      "price": 8.1,
+      "xpts": 5.63,
+      "fixture": "COV(H)"
+     }
+    ],
+    "transfers_out": [
+     {
+      "element": 40,
+      "name": "Rogers",
+      "team": "CHE",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.08,
+      "fixture": "NEW(H)"
+     }
+    ],
+    "lineup": [
+     {
+      "element": 1,
+      "name": "Raya",
+      "team": "ARS",
+      "position": "GKP",
+      "price": 6.2,
+      "xpts": 3.51,
+      "fixture": "IPS(H)"
+     },
+     {
+      "element": 115,
+      "name": "De Cuyper",
+      "team": "BHA",
+      "position": "DEF",
+      "price": 5.8,
+      "xpts": 4.38,
+      "fixture": "MUN(H)"
+     },
+     {
+      "element": 362,
+      "name": "Jacquet",
+      "team": "LIV",
+      "position": "DEF",
+      "price": 5.3,
+      "xpts": 3.99,
+      "fixture": "COV(H)"
+     },
+     {
+      "element": 330,
+      "name": "Bogle",
+      "team": "LEE",
+      "position": "DEF",
+      "price": 4.9,
+      "xpts": 3.96,
+      "fixture": "EVE(H)"
+     },
+     {
+      "element": 366,
+      "name": "Wirtz",
+      "team": "LIV",
+      "position": "MID",
+      "price": 8.1,
+      "xpts": 5.63,
+      "fixture": "COV(H)"
+     },
+     {
+      "element": 480,
+      "name": "Gibbs-White",
+      "team": "NFO",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.94,
+      "fixture": "FUL(H)"
+     },
+     {
+      "element": 124,
+      "name": "Gro\u00df",
+      "team": "BHA",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.74,
+      "fixture": "MUN(H)"
+     },
+     {
+      "element": 15,
+      "name": "\u00d8degaard",
+      "team": "ARS",
+      "position": "MID",
+      "price": 6.8,
+      "xpts": 4.63,
+      "fixture": "IPS(H)"
+     },
+     {
+      "element": 426,
+      "name": "B.Fernandes",
+      "team": "MUN",
+      "position": "MID",
+      "price": 11.7,
+      "xpts": 4.44,
+      "fixture": "BHA(A)"
+     },
+     {
+      "element": 346,
+      "name": "Calvert-Lewin",
+      "team": "LEE",
+      "position": "FWD",
+      "price": 6.5,
+      "xpts": 5.26,
+      "fixture": "EVE(H)"
+     },
+     {
+      "element": 106,
+      "name": "Thiago",
+      "team": "BRE",
+      "position": "FWD",
+      "price": 7.9,
+      "xpts": 5.18,
+      "fixture": "CRY(H)"
+     }
+    ],
+    "bench": [
+     {
+      "element": 109,
+      "name": "Verbruggen",
+      "team": "BHA",
+      "position": "GKP",
+      "price": 5.0,
+      "xpts": 2.94,
+      "fixture": "MUN(H)"
+     },
+     {
+      "element": 249,
+      "name": "Barry",
+      "team": "EVE",
+      "position": "FWD",
+      "price": 5.7,
+      "xpts": 3.39,
+      "fixture": "LEE(A)"
+     },
+     {
+      "element": 8,
+      "name": "Calafiori",
+      "team": "ARS",
+      "position": "DEF",
+      "price": 5.5,
+      "xpts": 2.93,
+      "fixture": "IPS(H)"
+     },
+     {
+      "element": 449,
+      "name": "Hall",
+      "team": "NEW",
+      "position": "DEF",
+      "price": 5.2,
+      "xpts": 2.8,
+      "fixture": "CHE(A)"
+     }
+    ],
+    "captain": {
+     "element": 366,
+     "name": "Wirtz",
+     "team": "LIV",
+     "position": "MID",
+     "price": 8.1,
+     "xpts": 5.63,
+     "fixture": "COV(H)"
+    },
+    "vice": {
+     "element": 346,
+     "name": "Calvert-Lewin",
+     "team": "LEE",
+     "position": "FWD",
+     "price": 6.5,
+     "xpts": 5.26,
+     "fixture": "EVE(H)"
+    }
+   },
+   {
+    "gw": 20,
+    "chip": null,
+    "xpts": 50.29,
+    "hits": 0,
+    "free_transfers": 1,
+    "bank": 2.6,
+    "transfers_in": [],
+    "transfers_out": [],
+    "lineup": [
+     {
+      "element": 1,
+      "name": "Raya",
+      "team": "ARS",
+      "position": "GKP",
+      "price": 6.2,
+      "xpts": 3.03,
+      "fixture": "BRE(H)"
+     },
+     {
+      "element": 115,
+      "name": "De Cuyper",
+      "team": "BHA",
+      "position": "DEF",
+      "price": 5.8,
+      "xpts": 4.15,
+      "fixture": "BOU(H)"
+     },
+     {
+      "element": 362,
+      "name": "Jacquet",
+      "team": "LIV",
+      "position": "DEF",
+      "price": 5.3,
+      "xpts": 3.5,
+      "fixture": "SUN(A)"
+     },
+     {
+      "element": 330,
+      "name": "Bogle",
+      "team": "LEE",
+      "position": "DEF",
+      "price": 4.9,
+      "xpts": 2.91,
+      "fixture": "MCI(H)"
+     },
+     {
+      "element": 426,
+      "name": "B.Fernandes",
+      "team": "MUN",
+      "position": "MID",
+      "price": 11.7,
+      "xpts": 5.32,
+      "fixture": "NEW(H)"
+     },
+     {
+      "element": 480,
+      "name": "Gibbs-White",
+      "team": "NFO",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.92,
+      "fixture": "HUL(H)"
+     },
+     {
+      "element": 366,
+      "name": "Wirtz",
+      "team": "LIV",
+      "position": "MID",
+      "price": 8.1,
+      "xpts": 4.33,
+      "fixture": "SUN(A)"
+     },
+     {
+      "element": 124,
+      "name": "Gro\u00df",
+      "team": "BHA",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.29,
+      "fixture": "BOU(H)"
+     },
+     {
+      "element": 15,
+      "name": "\u00d8degaard",
+      "team": "ARS",
+      "position": "MID",
+      "price": 6.8,
+      "xpts": 3.86,
+      "fixture": "BRE(H)"
+     },
+     {
+      "element": 346,
+      "name": "Calvert-Lewin",
+      "team": "LEE",
+      "position": "FWD",
+      "price": 6.5,
+      "xpts": 4.39,
+      "fixture": "MCI(H)"
+     },
+     {
+      "element": 249,
+      "name": "Barry",
+      "team": "EVE",
+      "position": "FWD",
+      "price": 5.7,
+      "xpts": 4.29,
+      "fixture": "AVL(H)"
+     }
+    ],
+    "bench": [
+     {
+      "element": 109,
+      "name": "Verbruggen",
+      "team": "BHA",
+      "position": "GKP",
+      "price": 5.0,
+      "xpts": 2.99,
+      "fixture": "BOU(H)"
+     },
+     {
+      "element": 106,
+      "name": "Thiago",
+      "team": "BRE",
+      "position": "FWD",
+      "price": 7.9,
+      "xpts": 3.26,
+      "fixture": "ARS(A)"
+     },
+     {
+      "element": 449,
+      "name": "Hall",
+      "team": "NEW",
+      "position": "DEF",
+      "price": 5.2,
+      "xpts": 2.84,
+      "fixture": "MUN(A)"
+     },
+     {
+      "element": 8,
+      "name": "Calafiori",
+      "team": "ARS",
+      "position": "DEF",
+      "price": 5.5,
+      "xpts": 2.4,
+      "fixture": "BRE(H)"
+     }
+    ],
+    "captain": {
+     "element": 426,
+     "name": "B.Fernandes",
+     "team": "MUN",
+     "position": "MID",
+     "price": 11.7,
+     "xpts": 5.32,
+     "fixture": "NEW(H)"
+    },
+    "vice": {
+     "element": 480,
+     "name": "Gibbs-White",
+     "team": "NFO",
+     "position": "MID",
+     "price": 8.0,
+     "xpts": 4.92,
+     "fixture": "HUL(H)"
+    }
+   }
+  ],
+  [
+   {
+    "gw": 18,
+    "chip": null,
+    "xpts": 54.06,
+    "hits": 0,
+    "free_transfers": 2,
+    "bank": 1.6,
+    "transfers_in": [
+     {
+      "element": 379,
+      "name": "Isak",
+      "team": "LIV",
+      "position": "FWD",
+      "price": 9.2,
+      "xpts": 4.34,
+      "fixture": "AVL(A)"
+     },
+     {
+      "element": 426,
+      "name": "B.Fernandes",
+      "team": "MUN",
+      "position": "MID",
+      "price": 11.7,
+      "xpts": 6.11,
+      "fixture": "SUN(H)"
+     }
+    ],
+    "transfers_out": [
+     {
+      "element": 95,
+      "name": "O.Dango",
+      "team": "BRE",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.24,
+      "fixture": "COV(A)"
+     },
+     {
+      "element": 411,
+      "name": "Haaland",
+      "team": "MCI",
+      "position": "FWD",
+      "price": 15.9,
+      "xpts": 5.86,
+      "fixture": "EVE(A)"
+     }
+    ],
+    "lineup": [
+     {
+      "element": 1,
+      "name": "Raya",
+      "team": "ARS",
+      "position": "GKP",
+      "price": 6.2,
+      "xpts": 3.38,
+      "fixture": "FUL(A)"
+     },
+     {
+      "element": 330,
+      "name": "Bogle",
+      "team": "LEE",
+      "position": "DEF",
+      "price": 4.9,
+      "xpts": 4.19,
+      "fixture": "HUL(A)"
+     },
+     {
+      "element": 115,
+      "name": "De Cuyper",
+      "team": "BHA",
+      "position": "DEF",
+      "price": 5.8,
+      "xpts": 3.76,
+      "fixture": "TOT(A)"
+     },
+     {
+      "element": 449,
+      "name": "Hall",
+      "team": "NEW",
+      "position": "DEF",
+      "price": 5.2,
+      "xpts": 3.65,
+      "fixture": "NFO(H)"
+     },
+     {
+      "element": 426,
+      "name": "B.Fernandes",
+      "team": "MUN",
+      "position": "MID",
+      "price": 11.7,
+      "xpts": 6.11,
+      "fixture": "SUN(H)"
+     },
+     {
+      "element": 40,
+      "name": "Rogers",
+      "team": "CHE",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.8,
+      "fixture": "IPS(A)"
+     },
+     {
+      "element": 480,
+      "name": "Gibbs-White",
+      "team": "NFO",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.27,
+      "fixture": "NEW(A)"
+     },
+     {
+      "element": 15,
+      "name": "\u00d8degaard",
+      "team": "ARS",
+      "position": "MID",
+      "price": 6.8,
+      "xpts": 4.06,
+      "fixture": "FUL(A)"
+     },
+     {
+      "element": 346,
+      "name": "Calvert-Lewin",
+      "team": "LEE",
+      "position": "FWD",
+      "price": 6.5,
+      "xpts": 5.34,
+      "fixture": "HUL(A)"
+     },
+     {
+      "element": 379,
+      "name": "Isak",
+      "team": "LIV",
+      "position": "FWD",
+      "price": 9.2,
+      "xpts": 4.34,
+      "fixture": "AVL(A)"
+     },
+     {
+      "element": 249,
+      "name": "Barry",
+      "team": "EVE",
+      "position": "FWD",
+      "price": 5.7,
+      "xpts": 4.05,
+      "fixture": "MCI(H)"
+     }
+    ],
+    "bench": [
+     {
+      "element": 109,
+      "name": "Verbruggen",
+      "team": "BHA",
+      "position": "GKP",
+      "price": 5.0,
+      "xpts": 2.95,
+      "fixture": "TOT(A)"
+     },
+     {
+      "element": 124,
+      "name": "Gro\u00df",
+      "team": "BHA",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.01,
+      "fixture": "TOT(A)"
+     },
+     {
+      "element": 362,
+      "name": "Jacquet",
+      "team": "LIV",
+      "position": "DEF",
+      "price": 5.3,
+      "xpts": 3.04,
+      "fixture": "AVL(A)"
+     },
+     {
+      "element": 8,
+      "name": "Calafiori",
+      "team": "ARS",
+      "position": "DEF",
+      "price": 5.5,
+      "xpts": 2.53,
+      "fixture": "FUL(A)"
+     }
+    ],
+    "captain": {
+     "element": 426,
+     "name": "B.Fernandes",
+     "team": "MUN",
+     "position": "MID",
+     "price": 11.7,
+     "xpts": 6.11,
+     "fixture": "SUN(H)"
+    },
+    "vice": {
+     "element": 346,
+     "name": "Calvert-Lewin",
+     "team": "LEE",
+     "position": "FWD",
+     "price": 6.5,
+     "xpts": 5.34,
+     "fixture": "HUL(A)"
+    }
+   },
+   {
+    "gw": 19,
+    "chip": null,
+    "xpts": 56.3,
+    "hits": 0,
+    "free_transfers": 1,
+    "bank": 1.3,
+    "transfers_in": [
+     {
+      "element": 366,
+      "name": "Wirtz",
+      "team": "LIV",
+      "position": "MID",
+      "price": 8.1,
+      "xpts": 5.63,
+      "fixture": "COV(H)"
+     }
+    ],
+    "transfers_out": [
+     {
+      "element": 40,
+      "name": "Rogers",
+      "team": "CHE",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.08,
+      "fixture": "NEW(H)"
+     }
+    ],
+    "lineup": [
+     {
+      "element": 1,
+      "name": "Raya",
+      "team": "ARS",
+      "position": "GKP",
+      "price": 6.2,
+      "xpts": 3.51,
+      "fixture": "IPS(H)"
+     },
+     {
+      "element": 115,
+      "name": "De Cuyper",
+      "team": "BHA",
+      "position": "DEF",
+      "price": 5.8,
+      "xpts": 4.38,
+      "fixture": "MUN(H)"
+     },
+     {
+      "element": 362,
+      "name": "Jacquet",
+      "team": "LIV",
+      "position": "DEF",
+      "price": 5.3,
+      "xpts": 3.99,
+      "fixture": "COV(H)"
+     },
+     {
+      "element": 330,
+      "name": "Bogle",
+      "team": "LEE",
+      "position": "DEF",
+      "price": 4.9,
+      "xpts": 3.96,
+      "fixture": "EVE(H)"
+     },
+     {
+      "element": 366,
+      "name": "Wirtz",
+      "team": "LIV",
+      "position": "MID",
+      "price": 8.1,
+      "xpts": 5.63,
+      "fixture": "COV(H)"
+     },
+     {
+      "element": 480,
+      "name": "Gibbs-White",
+      "team": "NFO",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.94,
+      "fixture": "FUL(H)"
+     },
+     {
+      "element": 124,
+      "name": "Gro\u00df",
+      "team": "BHA",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.74,
+      "fixture": "MUN(H)"
+     },
+     {
+      "element": 15,
+      "name": "\u00d8degaard",
+      "team": "ARS",
+      "position": "MID",
+      "price": 6.8,
+      "xpts": 4.63,
+      "fixture": "IPS(H)"
+     },
+     {
+      "element": 426,
+      "name": "B.Fernandes",
+      "team": "MUN",
+      "position": "MID",
+      "price": 11.7,
+      "xpts": 4.44,
+      "fixture": "BHA(A)"
+     },
+     {
+      "element": 346,
+      "name": "Calvert-Lewin",
+      "team": "LEE",
+      "position": "FWD",
+      "price": 6.5,
+      "xpts": 5.26,
+      "fixture": "EVE(H)"
+     },
+     {
+      "element": 379,
+      "name": "Isak",
+      "team": "LIV",
+      "position": "FWD",
+      "price": 9.2,
+      "xpts": 5.2,
+      "fixture": "COV(H)"
+     }
+    ],
+    "bench": [
+     {
+      "element": 109,
+      "name": "Verbruggen",
+      "team": "BHA",
+      "position": "GKP",
+      "price": 5.0,
+      "xpts": 2.94,
+      "fixture": "MUN(H)"
+     },
+     {
+      "element": 249,
+      "name": "Barry",
+      "team": "EVE",
+      "position": "FWD",
+      "price": 5.7,
+      "xpts": 3.39,
+      "fixture": "LEE(A)"
+     },
+     {
+      "element": 8,
+      "name": "Calafiori",
+      "team": "ARS",
+      "position": "DEF",
+      "price": 5.5,
+      "xpts": 2.93,
+      "fixture": "IPS(H)"
+     },
+     {
+      "element": 449,
+      "name": "Hall",
+      "team": "NEW",
+      "position": "DEF",
+      "price": 5.2,
+      "xpts": 2.8,
+      "fixture": "CHE(A)"
+     }
+    ],
+    "captain": {
+     "element": 366,
+     "name": "Wirtz",
+     "team": "LIV",
+     "position": "MID",
+     "price": 8.1,
+     "xpts": 5.63,
+     "fixture": "COV(H)"
+    },
+    "vice": {
+     "element": 346,
+     "name": "Calvert-Lewin",
+     "team": "LEE",
+     "position": "FWD",
+     "price": 6.5,
+     "xpts": 5.26,
+     "fixture": "EVE(H)"
+    }
+   },
+   {
+    "gw": 20,
+    "chip": null,
+    "xpts": 50.35,
+    "hits": 0,
+    "free_transfers": 1,
+    "bank": 1.3,
+    "transfers_in": [],
+    "transfers_out": [],
+    "lineup": [
+     {
+      "element": 1,
+      "name": "Raya",
+      "team": "ARS",
+      "position": "GKP",
+      "price": 6.2,
+      "xpts": 3.03,
+      "fixture": "BRE(H)"
+     },
+     {
+      "element": 115,
+      "name": "De Cuyper",
+      "team": "BHA",
+      "position": "DEF",
+      "price": 5.8,
+      "xpts": 4.15,
+      "fixture": "BOU(H)"
+     },
+     {
+      "element": 362,
+      "name": "Jacquet",
+      "team": "LIV",
+      "position": "DEF",
+      "price": 5.3,
+      "xpts": 3.5,
+      "fixture": "SUN(A)"
+     },
+     {
+      "element": 330,
+      "name": "Bogle",
+      "team": "LEE",
+      "position": "DEF",
+      "price": 4.9,
+      "xpts": 2.91,
+      "fixture": "MCI(H)"
+     },
+     {
+      "element": 426,
+      "name": "B.Fernandes",
+      "team": "MUN",
+      "position": "MID",
+      "price": 11.7,
+      "xpts": 5.32,
+      "fixture": "NEW(H)"
+     },
+     {
+      "element": 480,
+      "name": "Gibbs-White",
+      "team": "NFO",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.92,
+      "fixture": "HUL(H)"
+     },
+     {
+      "element": 366,
+      "name": "Wirtz",
+      "team": "LIV",
+      "position": "MID",
+      "price": 8.1,
+      "xpts": 4.33,
+      "fixture": "SUN(A)"
+     },
+     {
+      "element": 124,
+      "name": "Gro\u00df",
+      "team": "BHA",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.29,
+      "fixture": "BOU(H)"
+     },
+     {
+      "element": 346,
+      "name": "Calvert-Lewin",
+      "team": "LEE",
+      "position": "FWD",
+      "price": 6.5,
+      "xpts": 4.39,
+      "fixture": "MCI(H)"
+     },
+     {
+      "element": 249,
+      "name": "Barry",
+      "team": "EVE",
+      "position": "FWD",
+      "price": 5.7,
+      "xpts": 4.29,
+      "fixture": "AVL(H)"
+     },
+     {
+      "element": 379,
+      "name": "Isak",
+      "team": "LIV",
+      "position": "FWD",
+      "price": 9.2,
+      "xpts": 3.92,
+      "fixture": "SUN(A)"
+     }
+    ],
+    "bench": [
+     {
+      "element": 109,
+      "name": "Verbruggen",
+      "team": "BHA",
+      "position": "GKP",
+      "price": 5.0,
+      "xpts": 2.99,
+      "fixture": "BOU(H)"
+     },
+     {
+      "element": 15,
+      "name": "\u00d8degaard",
+      "team": "ARS",
+      "position": "MID",
+      "price": 6.8,
+      "xpts": 3.86,
+      "fixture": "BRE(H)"
+     },
+     {
+      "element": 449,
+      "name": "Hall",
+      "team": "NEW",
+      "position": "DEF",
+      "price": 5.2,
+      "xpts": 2.84,
+      "fixture": "MUN(A)"
+     },
+     {
+      "element": 8,
+      "name": "Calafiori",
+      "team": "ARS",
+      "position": "DEF",
+      "price": 5.5,
+      "xpts": 2.4,
+      "fixture": "BRE(H)"
+     }
+    ],
+    "captain": {
+     "element": 426,
+     "name": "B.Fernandes",
+     "team": "MUN",
+     "position": "MID",
+     "price": 11.7,
+     "xpts": 5.32,
+     "fixture": "NEW(H)"
+    },
+    "vice": {
+     "element": 480,
+     "name": "Gibbs-White",
+     "team": "NFO",
+     "position": "MID",
+     "price": 8.0,
+     "xpts": 4.92,
+     "fixture": "HUL(H)"
+    }
+   }
+  ],
+  [
+   {
+    "gw": 18,
+    "chip": null,
+    "xpts": 53.4,
+    "hits": 0,
+    "free_transfers": 2,
+    "bank": 0.3,
+    "transfers_in": [
+     {
+      "element": 154,
+      "name": "Palmer",
+      "team": "CHE",
+      "position": "MID",
+      "price": 9.5,
+      "xpts": 4.75,
+      "fixture": "IPS(A)"
+     },
+     {
+      "element": 304,
+      "name": "O'Shea",
+      "team": "IPS",
+      "position": "DEF",
+      "price": 3.9,
+      "xpts": 2.48,
+      "fixture": "CHE(H)"
+     }
+    ],
+    "transfers_out": [
+     {
+      "element": 8,
+      "name": "Calafiori",
+      "team": "ARS",
+      "position": "DEF",
+      "price": 5.5,
+      "xpts": 2.53,
+      "fixture": "FUL(A)"
+     },
+     {
+      "element": 40,
+      "name": "Rogers",
+      "team": "CHE",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.8,
+      "fixture": "IPS(A)"
+     }
+    ],
+    "lineup": [
+     {
+      "element": 1,
+      "name": "Raya",
+      "team": "ARS",
+      "position": "GKP",
+      "price": 6.2,
+      "xpts": 3.38,
+      "fixture": "FUL(A)"
+     },
+     {
+      "element": 330,
+      "name": "Bogle",
+      "team": "LEE",
+      "position": "DEF",
+      "price": 4.9,
+      "xpts": 4.19,
+      "fixture": "HUL(A)"
+     },
+     {
+      "element": 115,
+      "name": "De Cuyper",
+      "team": "BHA",
+      "position": "DEF",
+      "price": 5.8,
+      "xpts": 3.76,
+      "fixture": "TOT(A)"
+     },
+     {
+      "element": 449,
+      "name": "Hall",
+      "team": "NEW",
+      "position": "DEF",
+      "price": 5.2,
+      "xpts": 3.65,
+      "fixture": "NFO(H)"
+     },
+     {
+      "element": 154,
+      "name": "Palmer",
+      "team": "CHE",
+      "position": "MID",
+      "price": 9.5,
+      "xpts": 4.75,
+      "fixture": "IPS(A)"
+     },
+     {
+      "element": 480,
+      "name": "Gibbs-White",
+      "team": "NFO",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.27,
+      "fixture": "NEW(A)"
+     },
+     {
+      "element": 95,
+      "name": "O.Dango",
+      "team": "BRE",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.24,
+      "fixture": "COV(A)"
+     },
+     {
+      "element": 15,
+      "name": "\u00d8degaard",
+      "team": "ARS",
+      "position": "MID",
+      "price": 6.8,
+      "xpts": 4.06,
+      "fixture": "FUL(A)"
+     },
+     {
+      "element": 411,
+      "name": "Haaland",
+      "team": "MCI",
+      "position": "FWD",
+      "price": 15.9,
+      "xpts": 5.86,
+      "fixture": "EVE(A)"
+     },
+     {
+      "element": 346,
+      "name": "Calvert-Lewin",
+      "team": "LEE",
+      "position": "FWD",
+      "price": 6.5,
+      "xpts": 5.34,
+      "fixture": "HUL(A)"
+     },
+     {
+      "element": 249,
+      "name": "Barry",
+      "team": "EVE",
+      "position": "FWD",
+      "price": 5.7,
+      "xpts": 4.05,
+      "fixture": "MCI(H)"
+     }
+    ],
+    "bench": [
+     {
+      "element": 109,
+      "name": "Verbruggen",
+      "team": "BHA",
+      "position": "GKP",
+      "price": 5.0,
+      "xpts": 2.95,
+      "fixture": "TOT(A)"
+     },
+     {
+      "element": 124,
+      "name": "Gro\u00df",
+      "team": "BHA",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.01,
+      "fixture": "TOT(A)"
+     },
+     {
+      "element": 362,
+      "name": "Jacquet",
+      "team": "LIV",
+      "position": "DEF",
+      "price": 5.3,
+      "xpts": 3.04,
+      "fixture": "AVL(A)"
+     },
+     {
+      "element": 304,
+      "name": "O'Shea",
+      "team": "IPS",
+      "position": "DEF",
+      "price": 3.9,
+      "xpts": 2.48,
+      "fixture": "CHE(H)"
+     }
+    ],
+    "captain": {
+     "element": 411,
+     "name": "Haaland",
+     "team": "MCI",
+     "position": "FWD",
+     "price": 15.9,
+     "xpts": 5.86,
+     "fixture": "EVE(A)"
+    },
+    "vice": {
+     "element": 346,
+     "name": "Calvert-Lewin",
+     "team": "LEE",
+     "position": "FWD",
+     "price": 6.5,
+     "xpts": 5.34,
+     "fixture": "HUL(A)"
+    }
+   },
+   {
+    "gw": 19,
+    "chip": null,
+    "xpts": 54.48,
+    "hits": 0,
+    "free_transfers": 1,
+    "bank": 0.3,
+    "transfers_in": [],
+    "transfers_out": [],
+    "lineup": [
+     {
+      "element": 1,
+      "name": "Raya",
+      "team": "ARS",
+      "position": "GKP",
+      "price": 6.2,
+      "xpts": 3.51,
+      "fixture": "IPS(H)"
+     },
+     {
+      "element": 115,
+      "name": "De Cuyper",
+      "team": "BHA",
+      "position": "DEF",
+      "price": 5.8,
+      "xpts": 4.38,
+      "fixture": "MUN(H)"
+     },
+     {
+      "element": 362,
+      "name": "Jacquet",
+      "team": "LIV",
+      "position": "DEF",
+      "price": 5.3,
+      "xpts": 3.99,
+      "fixture": "COV(H)"
+     },
+     {
+      "element": 330,
+      "name": "Bogle",
+      "team": "LEE",
+      "position": "DEF",
+      "price": 4.9,
+      "xpts": 3.96,
+      "fixture": "EVE(H)"
+     },
+     {
+      "element": 480,
+      "name": "Gibbs-White",
+      "team": "NFO",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.94,
+      "fixture": "FUL(H)"
+     },
+     {
+      "element": 124,
+      "name": "Gro\u00df",
+      "team": "BHA",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.74,
+      "fixture": "MUN(H)"
+     },
+     {
+      "element": 15,
+      "name": "\u00d8degaard",
+      "team": "ARS",
+      "position": "MID",
+      "price": 6.8,
+      "xpts": 4.63,
+      "fixture": "IPS(H)"
+     },
+     {
+      "element": 95,
+      "name": "O.Dango",
+      "team": "BRE",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.26,
+      "fixture": "CRY(H)"
+     },
+     {
+      "element": 154,
+      "name": "Palmer",
+      "team": "CHE",
+      "position": "MID",
+      "price": 9.5,
+      "xpts": 4.11,
+      "fixture": "NEW(H)"
+     },
+     {
+      "element": 411,
+      "name": "Haaland",
+      "team": "MCI",
+      "position": "FWD",
+      "price": 15.9,
+      "xpts": 5.35,
+      "fixture": "TOT(H)"
+     },
+     {
+      "element": 346,
+      "name": "Calvert-Lewin",
+      "team": "LEE",
+      "position": "FWD",
+      "price": 6.5,
+      "xpts": 5.26,
+      "fixture": "EVE(H)"
+     }
+    ],
+    "bench": [
+     {
+      "element": 109,
+      "name": "Verbruggen",
+      "team": "BHA",
+      "position": "GKP",
+      "price": 5.0,
+      "xpts": 2.94,
+      "fixture": "MUN(H)"
+     },
+     {
+      "element": 249,
+      "name": "Barry",
+      "team": "EVE",
+      "position": "FWD",
+      "price": 5.7,
+      "xpts": 3.39,
+      "fixture": "LEE(A)"
+     },
+     {
+      "element": 449,
+      "name": "Hall",
+      "team": "NEW",
+      "position": "DEF",
+      "price": 5.2,
+      "xpts": 2.8,
+      "fixture": "CHE(A)"
+     },
+     {
+      "element": 304,
+      "name": "O'Shea",
+      "team": "IPS",
+      "position": "DEF",
+      "price": 3.9,
+      "xpts": 1.96,
+      "fixture": "ARS(A)"
+     }
+    ],
+    "captain": {
+     "element": 411,
+     "name": "Haaland",
+     "team": "MCI",
+     "position": "FWD",
+     "price": 15.9,
+     "xpts": 5.35,
+     "fixture": "TOT(H)"
+    },
+    "vice": {
+     "element": 346,
+     "name": "Calvert-Lewin",
+     "team": "LEE",
+     "position": "FWD",
+     "price": 6.5,
+     "xpts": 5.26,
+     "fixture": "EVE(H)"
+    }
+   },
+   {
+    "gw": 20,
+    "chip": null,
+    "xpts": 50.95,
+    "hits": 0,
+    "free_transfers": 2,
+    "bank": 3.7,
+    "transfers_in": [
+     {
+      "element": 166,
+      "name": "N.Jackson",
+      "team": "AVL",
+      "position": "FWD",
+      "price": 7.0,
+      "xpts": 4.36,
+      "fixture": "EVE(A)"
+     },
+     {
+      "element": 426,
+      "name": "B.Fernandes",
+      "team": "MUN",
+      "position": "MID",
+      "price": 11.7,
+      "xpts": 5.32,
+      "fixture": "NEW(H)"
+     }
+    ],
+    "transfers_out": [
+     {
+      "element": 95,
+      "name": "O.Dango",
+      "team": "BRE",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 2.84,
+      "fixture": "ARS(A)"
+     },
+     {
+      "element": 411,
+      "name": "Haaland",
+      "team": "MCI",
+      "position": "FWD",
+      "price": 15.9,
+      "xpts": 4.43,
+      "fixture": "LEE(A)"
+     }
+    ],
+    "lineup": [
+     {
+      "element": 1,
+      "name": "Raya",
+      "team": "ARS",
+      "position": "GKP",
+      "price": 6.2,
+      "xpts": 3.03,
+      "fixture": "BRE(H)"
+     },
+     {
+      "element": 115,
+      "name": "De Cuyper",
+      "team": "BHA",
+      "position": "DEF",
+      "price": 5.8,
+      "xpts": 4.15,
+      "fixture": "BOU(H)"
+     },
+     {
+      "element": 362,
+      "name": "Jacquet",
+      "team": "LIV",
+      "position": "DEF",
+      "price": 5.3,
+      "xpts": 3.5,
+      "fixture": "SUN(A)"
+     },
+     {
+      "element": 304,
+      "name": "O'Shea",
+      "team": "IPS",
+      "position": "DEF",
+      "price": 3.9,
+      "xpts": 3.22,
+      "fixture": "COV(H)"
+     },
+     {
+      "element": 426,
+      "name": "B.Fernandes",
+      "team": "MUN",
+      "position": "MID",
+      "price": 11.7,
+      "xpts": 5.32,
+      "fixture": "NEW(H)"
+     },
+     {
+      "element": 480,
+      "name": "Gibbs-White",
+      "team": "NFO",
+      "position": "MID",
+      "price": 8.0,
+      "xpts": 4.92,
+      "fixture": "HUL(H)"
+     },
+     {
+      "element": 124,
+      "name": "Gro\u00df",
+      "team": "BHA",
+      "position": "MID",
+      "price": 6.4,
+      "xpts": 4.29,
+      "fixture": "BOU(H)"
+     },
+     {
+      "element": 154,
+      "name": "Palmer",
+      "team": "CHE",
+      "position": "MID",
+      "price": 9.5,
+      "xpts": 4.17,
+      "fixture": "CRY(A)"
+     },
+     {
+      "element": 346,
+      "name": "Calvert-Lewin",
+      "team": "LEE",
+      "position": "FWD",
+      "price": 6.5,
+      "xpts": 4.39,
+      "fixture": "MCI(H)"
+     },
+     {
+      "element": 166,
+      "name": "N.Jackson",
+      "team": "AVL",
+      "position": "FWD",
+      "price": 7.0,
+      "xpts": 4.36,
+      "fixture": "EVE(A)"
+     },
+     {
+      "element": 249,
+      "name": "Barry",
+      "team": "EVE",
+      "position": "FWD",
+      "price": 5.7,
+      "xpts": 4.29,
+      "fixture": "AVL(H)"
+     }
+    ],
+    "bench": [
+     {
+      "element": 109,
+      "name": "Verbruggen",
+      "team": "BHA",
+      "position": "GKP",
+      "price": 5.0,
+      "xpts": 2.99,
+      "fixture": "BOU(H)"
+     },
+     {
+      "element": 15,
+      "name": "\u00d8degaard",
+      "team": "ARS",
+      "position": "MID",
+      "price": 6.8,
+      "xpts": 3.86,
+      "fixture": "BRE(H)"
+     },
+     {
+      "element": 330,
+      "name": "Bogle",
+      "team": "LEE",
+      "position": "DEF",
+      "price": 4.9,
+      "xpts": 2.91,
+      "fixture": "MCI(H)"
+     },
+     {
+      "element": 449,
+      "name": "Hall",
+      "team": "NEW",
+      "position": "DEF",
+      "price": 5.2,
+      "xpts": 2.84,
+      "fixture": "MUN(A)"
+     }
+    ],
+    "captain": {
+     "element": 426,
+     "name": "B.Fernandes",
+     "team": "MUN",
+     "position": "MID",
+     "price": 11.7,
+     "xpts": 5.32,
+     "fixture": "NEW(H)"
+    },
+    "vice": {
+     "element": 480,
+     "name": "Gibbs-White",
+     "team": "NFO",
+     "position": "MID",
+     "price": 8.0,
+     "xpts": 4.92,
+     "fixture": "HUL(H)"
+    }
+   }
+  ]
+ ],
+ "best_plan": 0,
+ "rival_chips": [
+  {
+   "manager": "Mawolangalanga",
+   "chips_left": {
+    "wildcard": [
+     2
+    ],
+    "freehit": [
+     1,
+     2
+    ],
+    "bboost": [
+     1,
+     2
+    ],
+    "3xc": [
+     2
+    ]
+   },
+   "bank": 2.4,
+   "free_transfers": 3
+  },
+  {
+   "manager": "Mbezy",
+   "chips_left": {
+    "wildcard": [
+     2
+    ],
+    "3xc": [
+     1,
+     2
+    ],
+    "freehit": [
+     2
+    ],
+    "bboost": [
+     2
+    ]
+   },
+   "bank": 0.2,
+   "free_transfers": 4
+  },
+  {
+   "manager": "Team Mamba",
+   "chips_left": {
+    "wildcard": [
+     2
+    ],
+    "freehit": [
+     2
+    ],
+    "bboost": [
+     2
+    ],
+    "3xc": [
+     2
+    ]
+   },
+   "bank": 8.1,
+   "free_transfers": 1
+  },
+  {
+   "manager": "Wantam FC",
+   "chips_left": {
+    "wildcard": [
+     2
+    ],
+    "3xc": [
+     1,
+     2
+    ],
+    "freehit": [
+     2
+    ],
+    "bboost": [
+     2
+    ]
+   },
+   "bank": 0.9,
+   "free_transfers": 3
+  },
+  {
+   "manager": "Dark Horse",
+   "chips_left": {
+    "wildcard": [
+     2
+    ],
+    "freehit": [
+     2
+    ],
+    "bboost": [
+     2
+    ],
+    "3xc": [
+     2
+    ]
+   },
+   "bank": 0.8,
+   "free_transfers": 1
+  },
+  {
+   "manager": "Heha",
+   "chips_left": {
+    "wildcard": [
+     2
+    ],
+    "bboost": [
+     1,
+     2
+    ],
+    "freehit": [
+     2
+    ],
+    "3xc": [
+     2
+    ]
+   },
+   "bank": 0.8,
+   "free_transfers": 3
+  },
+  {
+   "manager": "LB93's XI",
+   "chips_left": {
+    "wildcard": [
+     2
+    ],
+    "3xc": [
+     1,
+     2
+    ],
+    "freehit": [
+     2
+    ],
+    "bboost": [
+     2
+    ]
+   },
+   "bank": 0.2,
+   "free_transfers": 3
+  },
+  {
+   "manager": "The Invincibles XI",
+   "chips_left": {
+    "wildcard": [
+     2
+    ],
+    "freehit": [
+     1,
+     2
+    ],
+    "3xc": [
+     1,
+     2
+    ],
+    "bboost": [
+     2
+    ]
+   },
+   "bank": 0.5,
+   "free_transfers": 5
+  },
+  {
+   "manager": "Sinzy Stars\ufffd",
+   "chips_left": {
+    "wildcard": [
+     2
+    ],
+    "freehit": [
+     1,
+     2
+    ],
+    "3xc": [
+     1,
+     2
+    ],
+    "bboost": [
+     2
+    ]
+   },
+   "bank": 0.0,
+   "free_transfers": 5
+  },
+  {
+   "manager": "Gamblers",
+   "chips_left": {
+    "wildcard": [
+     1,
+     2
+    ],
+    "freehit": [
+     1,
+     2
+    ],
+    "bboost": [
+     1,
+     2
+    ],
+    "3xc": [
+     1,
+     2
+    ]
+   },
+   "bank": 0.0,
+   "free_transfers": 5
+  }
+ ]
+}
